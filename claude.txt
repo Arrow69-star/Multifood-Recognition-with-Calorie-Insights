@@ -1,0 +1,231 @@
+# Food & Calorie Detection App — Master Plan (0 → 100)
+
+**Starting point (as described):** Fine-tuned pretrained CNN (ResNet/EfficientNet/YOLO family), PyTorch/TensorFlow backend, mobile app on top, classes organized as folder-per-food-item, single-item classification only.
+
+**Target state:** A multi-food, multi-instance detector that counts items in a photo, estimates portion size, looks up calories/macros per item, sums totals, and ships as a real product with monetization — working across regions/cuisines, not just one country's food.
+
+**Core architectural shift (read this first):** Classification (what you have) answers "what is the dominant object in this image?" It cannot count 2 bananas or handle a plate with 4 different foods. Everything you want — counting, multiplying, summing, working "globally" — requires **object detection or instance segmentation**, not classification. This plan treats that migration as Phase 1's centerpiece. If your current model stays classification-only, the counting feature is not achievable no matter how much you expand classes or data.
+
+---
+
+## PHASE 0 — Foundations & Decisions (before touching code)
+
+Decisions to lock in now, because they change every phase downstream:
+
+1. **Detection framework**: Recommend **YOLOv8/YOLOv11 (Ultralytics)** — fastest to fine-tune, mobile-export friendly (ONNX/TFLite/CoreML), strong community datasets for food already exist in Roboflow Universe.
+2. **Nutrition data source**: Don't hand-build a calorie table. Use an existing nutrition database via API:
+   - USDA FoodData Central (free, US-focused, very reliable)
+   - Edamam Nutrition API (global coverage, paid tiers)
+   - Nutritionix (good for branded/restaurant foods)
+   - Open Food Facts (free, global, community-sourced — good for packaged foods)
+3. **Portion/volume estimation approach** (needed for accurate calories, not just "1 banana = X kcal"):
+   - Simple: bounding-box area + reference object (a standard plate diameter, a coin, or the user's fork) for scale.
+   - Better: depth estimation model (e.g., MiDaS) to estimate volume from a single 2D image.
+   - Most accurate: two-photo or LiDAR-assisted volume (iPhone Pro / some Android) — optional premium feature.
+4. **Class taxonomy strategy**: Flat classes (500+ individual food names) will hurt accuracy fast. Use a **hierarchical taxonomy**: coarse category (fruit, grain, protein, dairy, dessert) → subclass (banana, apple) → optional state (raw, cooked, fried). This lets you scale class count without collapsing accuracy.
+5. **Monetization model** (affects what you build first): freemium (basic scan free, portion/macro breakdown paid), B2B API licensing to fitness apps, or ads-free premium subscription. Pick one now — don't defer it to "later," because it changes which features you prioritize building well.
+
+---
+
+## PHASE 1 — Data & Architecture Migration (Classification → Detection)
+
+**Goal:** Convert your current setup into a detection-capable pipeline and expand the dataset.
+
+### 1.1 Re-annotate existing folder data as bounding boxes
+Your existing folder-per-class images already have clean single-label ground truth — reuse them, don't discard:
+- Auto-generate rough bounding boxes for single-object images using a pretrained open-vocabulary detector (e.g., Grounding DINO or SAM) to speed up labeling, then human-verify.
+- For new multi-object images (plates with several foods), label manually or via crowd-annotation using **Roboflow** or **CVAT** (both support YOLO-format export directly).
+
+### 1.2 Expand the dataset
+Public datasets to merge in (dedupe overlapping classes carefully):
+- **Food-101** (101 classes, good baseline, Western-leaning)
+- **Nutrition5k** (Google, includes weight/calorie ground truth — extremely valuable for your calorie-multiplication feature)
+- **FoodSeg103** (segmentation masks, good for portion estimation)
+- **Open Images** food subset (broad, global coverage)
+- Regional datasets (search for "UECFOOD" for Japanese food, "ChineseFoodNet", "IndianFood101") to hit your "work globally" goal — this is where most apps fail: they're trained almost entirely on Western food.
+
+Target for v1 of the new pipeline: 150–300 well-populated classes rather than jumping straight to thousands — quality and balance beat raw class count.
+
+### 1.3 Directory / dataset structure (replace the folder-per-class scheme)
+Move to YOLO format:
+```
+dataset/
+  images/
+    train/
+    val/
+    test/
+  labels/
+    train/   # one .txt per image: class_id x_center y_center width height (normalized)
+    val/
+    test/
+  data.yaml  # class names + paths
+```
+
+### 1.4 Example: converting a classification folder into a detection stub dataset
+```python
+# convert_folders_to_yolo_stub.py
+# For single-object images only: box = whole image (temporary until re-labeled properly)
+import os, glob
+from PIL import Image
+
+SRC = "old_classification_dataset"
+DST = "yolo_dataset"
+classes = sorted(os.listdir(SRC))
+
+os.makedirs(f"{DST}/images/train", exist_ok=True)
+os.makedirs(f"{DST}/labels/train", exist_ok=True)
+
+for class_id, class_name in enumerate(classes):
+    for img_path in glob.glob(f"{SRC}/{class_name}/*.jpg"):
+        img = Image.open(img_path)
+        w, h = img.size
+        fname = os.path.basename(img_path)
+        img.save(f"{DST}/images/train/{fname}")
+        # whole-image box as placeholder — replace with real boxes via annotation tool ASAP
+        with open(f"{DST}/labels/train/{fname.rsplit('.',1)[0]}.txt", "w") as f:
+            f.write(f"{class_id} 0.5 0.5 1.0 1.0\n")
+
+with open(f"{DST}/data.yaml", "w") as f:
+    f.write(f"train: {DST}/images/train\nval: {DST}/images/val\n")
+    f.write(f"nc: {len(classes)}\nnames: {classes}\n")
+```
+This gets you running immediately, but plan to replace the placeholder full-image boxes with real bounding boxes within the first few weeks — the placeholder boxes will actively hurt detection accuracy if left in.
+
+---
+
+## PHASE 2 — Detection Model Training (the "counting" brain)
+
+### 2.1 Install and baseline train (Ultralytics YOLO)
+```bash
+pip install ultralytics
+
+yolo task=detect mode=train \
+  model=yolov8m.pt \
+  data=yolo_dataset/data.yaml \
+  epochs=100 \
+  imgsz=640 \
+  batch=16 \
+  patience=20 \
+  project=food_detector \
+  name=v1_baseline
+```
+
+### 2.2 Evaluate
+```bash
+yolo task=detect mode=val model=food_detector/v1_baseline/weights/best.pt data=yolo_dataset/data.yaml
+```
+Watch per-class mAP, not just overall mAP — with food classes, rare items (exotic fruits, regional dishes) will lag badly and need targeted data collection.
+
+### 2.3 Counting logic (this is the "2 bananas" feature)
+Once detection works, counting is just post-processing on the model's output — no separate "counting model" needed:
+```python
+from ultralytics import YOLO
+
+model = YOLO("food_detector/v1_baseline/weights/best.pt")
+results = model("plate_photo.jpg")[0]
+
+from collections import Counter
+counts = Counter(model.names[int(box.cls)] for box in results.boxes)
+# counts = {"banana": 2, "apple": 1}
+```
+
+### 2.4 Calorie calculation engine
+```python
+CALORIES_PER_UNIT = {  # from USDA/Edamam lookup, cached locally
+    "banana": 105,   # medium banana, ~118g
+    "apple": 95,
+}
+
+def calculate_total_calories(counts: dict) -> int:
+    return sum(CALORIES_PER_UNIT.get(item, 0) * qty for item, qty in counts.items())
+```
+For production, don't hardcode this dict — call the nutrition API live (with local caching) so values stay accurate and you can support thousands of items without retraining anything.
+
+### 2.5 Portion-adjusted calories (more accurate than per-unit)
+Use bounding box area (or segmentation mask area) relative to a reference object to scale a base calorie value up/down instead of assuming every banana is "one medium banana." This is what separates a toy app from something people actually trust.
+
+---
+
+## PHASE 3 — Fine-Grained Recognition & Model "Brain" Expansion
+
+**Goal:** More classes without accuracy collapse — this is the part you flagged as expanding "the brain."
+
+### 3.1 Hierarchical classification head
+Instead of one flat softmax over 500+ classes, train two heads:
+- Coarse head: ~15 categories (fruit, grain, meat, dairy, dessert, beverage, etc.)
+- Fine head: conditioned on coarse prediction, only chooses among that category's items
+
+This is standard practice for large-class-count food recognition and dramatically improves accuracy at scale versus flat classification.
+
+### 3.2 Continual / incremental learning (add new classes without full retrain)
+Options ranked by effort:
+- **Simplest**: periodic full retrain as dataset grows (fine if <50k images, weekly/monthly cadence)
+- **Better**: fine-tune only the classification head on new classes, freeze backbone
+- **Best for scale**: embedding-based retrieval (train a feature embedding model, e.g., via metric learning/triplet loss) — new foods can be added by just adding reference embeddings, no retraining at all. This is how apps like Google Lens scale to huge open-ended categories.
+
+### 3.3 Training command for head-only fine-tuning (fast class expansion)
+```python
+import torch
+from torchvision import models
+
+model = models.efficientnet_b3(weights="IMAGENET1K_V1")
+for param in model.features.parameters():
+    param.requires_grad = False  # freeze backbone
+
+model.classifier[1] = torch.nn.Linear(model.classifier[1].in_features, NEW_NUM_CLASSES)
+# train only classifier[1] — much faster, avoids catastrophic forgetting of old classes
+```
+
+### 3.4 Data augmentation to catch "smallest gradient" differences
+If the real goal is distinguishing subtle states (ripe vs unripe banana, raw vs cooked, fresh vs spoiled):
+- Add explicit sub-state classes (banana_green, banana_ripe, banana_overripe) rather than expecting one class to capture it.
+- Use targeted augmentation: color jitter/HSV shifts during training so the model learns color as a *feature* rather than *noise* — this is the opposite of typical augmentation advice and is important here since you specifically want it sensitive to color/ripeness gradients.
+
+---
+
+## PHASE 4 — App, Deployment, Global Scale & Monetization
+
+### 4.1 Export for mobile
+```bash
+yolo export model=food_detector/v1_baseline/weights/best.pt format=tflite   # Android
+yolo export model=food_detector/v1_baseline/weights/best.pt format=coreml  # iOS
+```
+
+### 4.2 Pipeline & experiment tracking (don't skip this as you scale)
+- **DVC** or **Weights & Biases** to version datasets and track experiments across your 4 phases — essential once multiple people or multiple model versions are in play.
+- Simple folder-based versioning is fine at first, but you'll lose track fast once you're iterating weekly.
+
+### 4.3 Global readiness checklist
+- Multi-language UI (start with your top 5 target markets)
+- Region-aware food taxonomy (don't just translate labels — regional dishes need their own classes and reference calorie/portion data)
+- Local nutrition data sources per region where possible (USDA ≠ accurate for South Asian or East Asian dishes)
+
+### 4.4 Monetization paths (pick 1 primary, add others later)
+- **Freemium**: free single-item scan; paid tier unlocks multi-item counting, macro breakdown, portion-size calibration, history/trends.
+- **B2B API**: license your detection+calorie endpoint to fitness/diet apps that don't want to build their own model.
+- **Subscription + ads-free**: standard consumer app model, works well if you also build habit-forming features (streaks, logging, trends).
+
+### 4.5 Backend shape (minimal viable)
+```
+Mobile app → uploads photo → Inference API (FastAPI + your exported model)
+                             → returns detections + counts
+                             → calls Nutrition API (cached) → returns calories/macros
+                             → app displays results, logs to user's diary
+```
+
+---
+
+## Suggested Order of Execution (practical sequencing)
+1. Fix Phase 1.1–1.3 (real bounding box data) — nothing else matters until this exists.
+2. Get a YOLO baseline training and evaluating (Phase 2.1–2.2), even with imperfect data.
+3. Ship counting + hardcoded calorie lookup as an internal test build (Phase 2.3–2.4) — get a working end-to-end loop before optimizing accuracy.
+4. Layer in portion estimation (2.5), hierarchical classes (3.1), and live nutrition API (replacing hardcoded dict).
+5. Only then invest in class-count expansion and global/regional data — expanding classes on a broken pipeline just multiplies the rework later.
+6. Deployment, monetization wiring, and global launch prep last.
+
+---
+
+## Open questions I'd want answered before Phase 1 starts
+- What did you mean by "4 gradients" — literal image gradients (e.g., ripeness/freshness via color/edge features) or your 4-phase pipeline? This changes whether Phase 3.4 needs to be a bigger, earlier priority.
+- Roughly how many images per class do you currently have? This determines whether you can train detection directly or need synthetic/augmented data first.
+- Target launch markets/cuisines — determines which regional datasets to prioritize in Phase 1.2.

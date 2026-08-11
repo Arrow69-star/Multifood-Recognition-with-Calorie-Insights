@@ -1,0 +1,10 @@
+roti
+egg
+drink
+fruits
+vegetables
+salad
+pizza
+pulao
+bread
+rice

@@ -1,0 +1,19 @@
+# Correct root path for Phase 2
+path: D:/Multifood Project/Phase_2_Model_Training/06_Split_Dataset
+
+train: Train_Set/images
+val: Test_Set/images
+test: Test_Set/images
+
+nc: 10
+names:
+  0: roti
+  1: egg
+  2: drink
+  3: fruits
+  4: vegetables
+  5: salad
+  6: pizza_slice
+  7: pulao
+  8: bread_slice
+  9: rice

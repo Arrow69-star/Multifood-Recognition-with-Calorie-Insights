@@ -1,0 +1,19 @@
+YOLOv8 Model Description
+
+Selected Model: YOLOv8
+Reason: Fast, accurate, supports multi-object detection.
+Architecture: Backbone, Neck, Detection Head.
+
+1. Model Selection
+Selected Model: YOLOv8 (You Only Look Once - Version 8)
+
+Justification: We chose YOLOv8 because it offers the best balance between speed and accuracy. It is a single-stage detector, meaning it can identify multiple food items (like Roti, Salad, and Rice) in a single pass, making it fast enough for real-time calorie estimation.
+
+2. Model Architecture
+The YOLOv8 architecture consists of three key components:
+
+Backbone (Feature Extractor): It extracts visual features from the image, capturing details like the texture of bread or the shape of a fruit.
+
+Neck (Feature Fusion): This layer combines high-level semantic features with low-level details, ensuring the model detects both small items (like a slice of lime) and large items (like a pizza) accurately.
+
+Detection Head: The final layer predicts the class (e.g., "Pizza") and the bounding box coordinates simultaneously for each detected object.

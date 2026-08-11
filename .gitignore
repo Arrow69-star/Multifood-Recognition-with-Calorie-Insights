@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Uploads (user-generated at runtime)
+uploads/
+
+# Final Report & Presentation (too large / not code)
+Final_Phase_FoodVision/Final Project Report.doc
+Final_Phase_FoodVision/Final_Presentation_FYP.ppt
+
+# YOLO training run caches (can be regenerated)
+*.cache

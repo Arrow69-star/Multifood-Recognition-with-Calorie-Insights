@@ -1,0 +1,26 @@
+=================================================================
+  FoodVision — Fine-Tuning Comparison Report
+=================================================================
+
+  Initial Training Config:
+    Epochs=50, LR=auto, ImgSz=640, Augmentation=default
+
+  Fine-Tuning Config:
+    Epochs=80, LR0=0.005, LRF=0.01, ImgSz=640
+    Augmentation: mosaic=1.0, fliplr=0.5, flipud=0.1,
+                  degrees=10, scale=0.5, hsv_h=0.015
+
+-----------------------------------------------------------------
+  Metric              Before      After     Change     Status
+-----------------------------------------------------------------
+  Precision           0.0102     0.9591    +0.9489   ✅ Better
+  Recall              0.9944     0.9891    -0.0053   ⚠️ Worse
+  F1-Score            0.0202     0.9739    +0.9537   ✅ Better
+  mAP@50              0.1926     0.9824    +0.7898   ✅ Better
+  mAP@50-95           0.1653     0.8864    +0.7211   ✅ Better
+-----------------------------------------------------------------
+
+  🎯 CONCLUSION: Fine-tuning IMPROVED model performance.
+     mAP@50 improved by +0.7898
+
+=================================================================

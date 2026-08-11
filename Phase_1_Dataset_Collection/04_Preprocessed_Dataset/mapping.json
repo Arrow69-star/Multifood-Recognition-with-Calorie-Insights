@@ -1,0 +1,9892 @@
+{
+  "img001.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        0,
+        299,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img002.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        53,
+        320,
+        267
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img003.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        0,
+        299,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img004.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img005.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img006.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img007.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img008.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        32,
+        0,
+        288,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img009.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        355,
+        320,
+        604
+      ]
+    }
+  ],
+  "img010.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img011.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img012.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        352,
+        0,
+        608,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img013.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        54,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img014.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img015.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        0,
+        319,
+        319
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img016.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img017.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        54,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img018.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img019.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        54,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img020.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img021.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img022.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        30,
+        640,
+        289
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img023.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img024.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        360,
+        0,
+        600,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img025.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img026.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img027.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        40,
+        0,
+        279,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img028.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img029.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img030.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        0,
+        288,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img031.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img032.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        53,
+        320,
+        267
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        320,
+        6,
+        640,
+        313
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        352,
+        320,
+        607
+      ]
+    }
+  ],
+  "img033.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        41,
+        320,
+        279
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img034.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img035.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img036.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img037.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        28,
+        320,
+        292,
+        640
+      ]
+    }
+  ],
+  "img038.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        54,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        55,
+        640,
+        265
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img039.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        28,
+        0,
+        292,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        40,
+        320,
+        279,
+        640
+      ]
+    }
+  ],
+  "img040.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img041.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img042.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img043.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        21,
+        0,
+        299,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img044.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        396,
+        320,
+        564
+      ]
+    }
+  ],
+  "img045.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        32,
+        0,
+        288,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img046.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        70,
+        640,
+        250
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        374,
+        320,
+        586
+      ]
+    }
+  ],
+  "img047.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img048.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        43,
+        0,
+        277,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img049.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        36,
+        320,
+        284,
+        640
+      ]
+    }
+  ],
+  "img050.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img051.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img052.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img053.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        0,
+        287,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img054.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        0,
+        319,
+        319
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img055.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        0,
+        299,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        370,
+        320,
+        590
+      ]
+    }
+  ],
+  "img056.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img057.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        2,
+        640,
+        318
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img058.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img059.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img060.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        361,
+        0,
+        599,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        46,
+        320,
+        274,
+        640
+      ]
+    }
+  ],
+  "img061.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img062.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        0,
+        288,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        30,
+        640,
+        289
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img063.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img064.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        320,
+        319,
+        639
+      ]
+    }
+  ],
+  "img065.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        54,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img066.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img067.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        360,
+        0,
+        599,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img068.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        360,
+        0,
+        600,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        381,
+        320,
+        579
+      ]
+    }
+  ],
+  "img069.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        76,
+        320,
+        244
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img070.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img071.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        40,
+        0,
+        279,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img072.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        396,
+        320,
+        564
+      ]
+    }
+  ],
+  "img073.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img074.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img075.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        10,
+        320,
+        310
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img076.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img077.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        10,
+        320,
+        310
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img078.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        25,
+        640,
+        294
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img079.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        32,
+        0,
+        287,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        50,
+        640,
+        269
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        320,
+        287,
+        640
+      ]
+    }
+  ],
+  "img080.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img081.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        0,
+        319,
+        319
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img082.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        54,
+        319,
+        266
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        360,
+        0,
+        600,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img083.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img084.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        31,
+        320,
+        289
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img085.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        337,
+        320,
+        623
+      ]
+    }
+  ],
+  "img086.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        366,
+        320,
+        594
+      ]
+    }
+  ],
+  "img087.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        76,
+        320,
+        244
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img088.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img089.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img090.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        345,
+        320,
+        614
+      ]
+    }
+  ],
+  "img091.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        70,
+        640,
+        250
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img092.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img093.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        46,
+        320,
+        274
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img094.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        360,
+        0,
+        600,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        363,
+        319,
+        596
+      ]
+    }
+  ],
+  "img095.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img096.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        46,
+        640,
+        274
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img097.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        54,
+        320,
+        265,
+        640
+      ]
+    }
+  ],
+  "img098.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img099.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img100.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        50,
+        320,
+        270
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        320,
+        320,
+        639
+      ]
+    }
+  ],
+  "img101.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img102.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        70,
+        640,
+        250
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img103.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        6,
+        320,
+        313
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img104.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        366,
+        0,
+        594,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img105.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img106.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img107.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img108.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img109.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img110.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img111.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img112.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        396,
+        320,
+        564
+      ]
+    }
+  ],
+  "img113.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        54,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img114.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        32,
+        0,
+        288,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img115.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        0,
+        320,
+        319
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img116.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img117.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        6,
+        320,
+        313
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img118.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        48,
+        320,
+        271
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img119.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        13,
+        320,
+        306
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        639,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img120.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        49,
+        320,
+        271
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img121.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img122.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img123.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img124.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img125.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        40,
+        0,
+        279,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img126.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img127.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img128.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        30,
+        320,
+        289
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        360,
+        0,
+        600,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img129.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        50,
+        640,
+        270
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img130.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img131.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        337,
+        320,
+        623
+      ]
+    }
+  ],
+  "img132.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img133.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        40,
+        320,
+        279
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img134.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img135.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img136.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img137.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        40,
+        320,
+        279
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img138.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        31,
+        320,
+        289
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        29,
+        320,
+        291,
+        640
+      ]
+    }
+  ],
+  "img139.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        0,
+        639,
+        319
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        32,
+        320,
+        287,
+        640
+      ]
+    }
+  ],
+  "img140.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        320,
+        287,
+        640
+      ]
+    }
+  ],
+  "img141.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img142.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        350,
+        320,
+        609
+      ]
+    }
+  ],
+  "img143.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img144.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        370,
+        320,
+        590
+      ]
+    }
+  ],
+  "img145.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        29,
+        0,
+        291,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img146.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img147.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        351,
+        320,
+        609
+      ]
+    }
+  ],
+  "img148.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        21,
+        640,
+        299
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img149.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        28,
+        0,
+        292,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img150.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img151.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        369,
+        0,
+        591,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img152.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img153.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        54,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img154.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        43,
+        0,
+        277,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img155.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img156.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        352,
+        320,
+        608
+      ]
+    }
+  ],
+  "img157.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img158.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img159.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        355,
+        320,
+        604
+      ]
+    }
+  ],
+  "img160.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img161.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        320,
+        319,
+        640
+      ]
+    }
+  ],
+  "img162.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        48,
+        320,
+        271
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        352,
+        320,
+        608
+      ]
+    }
+  ],
+  "img163.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        360,
+        0,
+        599,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img164.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        40,
+        0,
+        279,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        320,
+        319,
+        639
+      ]
+    }
+  ],
+  "img165.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        352,
+        0,
+        607,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img166.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img167.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img168.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img169.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img170.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        28,
+        320,
+        292,
+        640
+      ]
+    }
+  ],
+  "img171.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        40,
+        0,
+        279,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        0,
+        639,
+        319
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img172.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        370,
+        320,
+        589
+      ]
+    }
+  ],
+  "img173.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        21,
+        640,
+        299
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img174.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        366,
+        320,
+        594
+      ]
+    }
+  ],
+  "img175.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img176.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        48,
+        640,
+        271
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img177.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        54,
+        320,
+        265
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        352,
+        0,
+        607,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img178.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        360,
+        0,
+        599,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        337,
+        320,
+        623
+      ]
+    }
+  ],
+  "img179.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        337,
+        320,
+        623
+      ]
+    }
+  ],
+  "img180.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        41,
+        0,
+        279,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img181.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img182.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img183.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img184.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img185.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img186.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img187.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img188.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img189.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img190.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img191.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        351,
+        320,
+        609
+      ]
+    }
+  ],
+  "img192.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img193.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        50,
+        320,
+        270
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img194.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img195.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        70,
+        640,
+        250
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        374,
+        320,
+        586
+      ]
+    }
+  ],
+  "img196.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        16,
+        0,
+        304,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img197.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        360,
+        0,
+        599,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img198.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        330,
+        320,
+        630
+      ]
+    }
+  ],
+  "img199.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        360,
+        320,
+        599
+      ]
+    }
+  ],
+  "img200.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        326,
+        320,
+        633
+      ]
+    }
+  ],
+  "img201.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img202.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        36,
+        0,
+        284,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img203.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        48,
+        320,
+        271
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img204.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        352,
+        0,
+        607,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img205.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img206.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        360,
+        0,
+        600,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        370,
+        320,
+        590
+      ]
+    }
+  ],
+  "img207.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        46,
+        320,
+        274,
+        640
+      ]
+    }
+  ],
+  "img208.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        32,
+        0,
+        288,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        28,
+        320,
+        292,
+        640
+      ]
+    }
+  ],
+  "img209.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img210.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        30,
+        0,
+        290,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img211.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        32,
+        0,
+        288,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img212.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img213.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        54,
+        320,
+        265,
+        640
+      ]
+    }
+  ],
+  "img214.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img215.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        21,
+        320,
+        299
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        70,
+        640,
+        250
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        373,
+        320,
+        587
+      ]
+    }
+  ],
+  "img216.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img217.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img218.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img219.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        345,
+        320,
+        614
+      ]
+    }
+  ],
+  "img220.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img221.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        2,
+        320,
+        318
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img222.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img223.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img224.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img225.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        53,
+        320,
+        267
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img226.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img227.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img228.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img229.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        46,
+        640,
+        274
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img230.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        49,
+        0,
+        271,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img231.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img232.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        30,
+        320,
+        289
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img233.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        0,
+        319,
+        319
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img234.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        370,
+        320,
+        589
+      ]
+    }
+  ],
+  "img235.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        372,
+        0,
+        588,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img236.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        10,
+        320,
+        310
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        50,
+        640,
+        270
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img237.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        366,
+        0,
+        594,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img238.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img239.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        372,
+        0,
+        588,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        370,
+        320,
+        589
+      ]
+    }
+  ],
+  "img240.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img241.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img242.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        51,
+        320,
+        268
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        70,
+        640,
+        250
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img243.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img244.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        384,
+        0,
+        575,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img245.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        70,
+        640,
+        250
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img246.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img247.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        30,
+        640,
+        289
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img248.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img249.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img250.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        44,
+        640,
+        275
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        330,
+        320,
+        630
+      ]
+    }
+  ],
+  "img251.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img252.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        54,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img253.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        330,
+        320,
+        630
+      ]
+    }
+  ],
+  "img254.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img255.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        41,
+        320,
+        279
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img256.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img257.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img258.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img259.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        23,
+        640,
+        296
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img260.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img261.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img262.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img263.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        32,
+        0,
+        288,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        330,
+        320,
+        630
+      ]
+    }
+  ],
+  "img264.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        320,
+        279,
+        640
+      ]
+    }
+  ],
+  "img265.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img266.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        54,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img267.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img268.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        330,
+        320,
+        630
+      ]
+    }
+  ],
+  "img269.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        373,
+        320,
+        587
+      ]
+    }
+  ],
+  "img270.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        43,
+        320,
+        277
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img271.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img272.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img273.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img274.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        320,
+        319,
+        639
+      ]
+    }
+  ],
+  "img275.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        50,
+        320,
+        270
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        361,
+        320,
+        599
+      ]
+    }
+  ],
+  "img276.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        0,
+        299,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img277.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        360,
+        0,
+        600,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img278.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img279.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        360,
+        0,
+        600,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img280.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img281.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        40,
+        0,
+        279,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        50,
+        640,
+        269
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img282.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img283.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img284.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        16,
+        0,
+        304,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        330,
+        320,
+        630
+      ]
+    }
+  ],
+  "img285.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img286.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        360,
+        0,
+        600,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        381,
+        320,
+        579
+      ]
+    }
+  ],
+  "img287.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img288.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        40,
+        320,
+        279,
+        640
+      ]
+    }
+  ],
+  "img289.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img290.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img291.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        373,
+        0,
+        587,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img292.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img293.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        349,
+        0,
+        611,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img294.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img295.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        368,
+        320,
+        591
+      ]
+    }
+  ],
+  "img296.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        30,
+        320,
+        289
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img297.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        46,
+        320,
+        274,
+        640
+      ]
+    }
+  ],
+  "img298.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        0,
+        299,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img299.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        10,
+        640,
+        310
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img300.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img301.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        351,
+        320,
+        609
+      ]
+    }
+  ],
+  "img302.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img303.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img304.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img305.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img306.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img307.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        31,
+        320,
+        289
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        352,
+        0,
+        607,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img308.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img309.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img310.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        32,
+        640,
+        288
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        361,
+        320,
+        599
+      ]
+    }
+  ],
+  "img311.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        375,
+        320,
+        585
+      ]
+    }
+  ],
+  "img312.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img313.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        16,
+        0,
+        304,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img314.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img315.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img316.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        46,
+        320,
+        274,
+        640
+      ]
+    }
+  ],
+  "img317.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img318.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        350,
+        320,
+        609
+      ]
+    }
+  ],
+  "img319.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img320.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        26,
+        320,
+        293
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img321.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        40,
+        0,
+        279,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        368,
+        320,
+        591
+      ]
+    }
+  ],
+  "img322.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        360,
+        0,
+        599,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img323.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        0,
+        287,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img324.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        76,
+        320,
+        244
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img325.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img326.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img327.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        352,
+        0,
+        608,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        43,
+        320,
+        277,
+        640
+      ]
+    }
+  ],
+  "img328.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img329.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img330.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img331.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        10,
+        320,
+        310
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        32,
+        640,
+        288
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        32,
+        320,
+        287,
+        640
+      ]
+    }
+  ],
+  "img332.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        352,
+        320,
+        608
+      ]
+    }
+  ],
+  "img333.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img334.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        352,
+        0,
+        608,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img335.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        40,
+        0,
+        280,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        361,
+        320,
+        599
+      ]
+    }
+  ],
+  "img336.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        267
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img337.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img338.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        320,
+        40,
+        640,
+        280
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img339.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        49,
+        0,
+        271,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img340.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img341.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img342.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img343.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        32,
+        0,
+        288,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img344.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        50,
+        640,
+        269
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img345.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img346.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        32,
+        0,
+        288,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img347.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        0,
+        287,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        70,
+        640,
+        250
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        360,
+        320,
+        599
+      ]
+    }
+  ],
+  "img348.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img349.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img350.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img351.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img352.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        40,
+        320,
+        279
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img353.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img354.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        396,
+        320,
+        564
+      ]
+    }
+  ],
+  "img355.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img356.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        361,
+        0,
+        599,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        40,
+        320,
+        279,
+        640
+      ]
+    }
+  ],
+  "img357.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        43,
+        0,
+        277,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img358.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        21,
+        0,
+        299,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img359.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        0,
+        299,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img360.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        320,
+        70,
+        640,
+        250
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img361.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        320,
+        54,
+        639,
+        266
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img362.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        341,
+        0,
+        619,
+        320
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img363.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img364.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        50,
+        640,
+        269
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img365.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        341,
+        0,
+        619,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        40,
+        320,
+        279,
+        640
+      ]
+    }
+  ],
+  "img366.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        320,
+        319,
+        639
+      ]
+    }
+  ],
+  "img367.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        31,
+        320,
+        289
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img368.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        54,
+        320,
+        265
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img369.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img370.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        360,
+        0,
+        600,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img371.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img372.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img373.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        320,
+        267,
+        640
+      ]
+    }
+  ],
+  "img374.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        40,
+        0,
+        279,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img375.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        43,
+        0,
+        277,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        352,
+        0,
+        608,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        32,
+        320,
+        287,
+        640
+      ]
+    }
+  ],
+  "img376.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img377.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img378.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        10,
+        320,
+        310
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img379.jpg": [
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        390,
+        320,
+        570
+      ]
+    }
+  ],
+  "img380.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img381.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        54,
+        0,
+        265,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        381,
+        320,
+        579
+      ]
+    }
+  ],
+  "img382.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        56,
+        320,
+        263
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img383.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img384.jpg": [
+    {
+      "class": "drink",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        40,
+        320,
+        280,
+        640
+      ]
+    }
+  ],
+  "img385.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img386.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        46,
+        320,
+        274
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        320,
+        319,
+        639
+      ]
+    }
+  ],
+  "img387.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        0,
+        54,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img388.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        43,
+        0,
+        277,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img389.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        40,
+        320,
+        280
+      ]
+    },
+    {
+      "class": "salad",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img390.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        346,
+        320,
+        613
+      ]
+    }
+  ],
+  "img391.jpg": [
+    {
+      "class": "vegetables",
+      "bbox": [
+        32,
+        0,
+        288,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        363,
+        0,
+        597,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        21,
+        320,
+        299,
+        640
+      ]
+    }
+  ],
+  "img392.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img393.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        320,
+        61,
+        640,
+        259
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ],
+  "img394.jpg": [
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "rice",
+      "bbox": [
+        320,
+        0,
+        640,
+        320
+      ]
+    },
+    {
+      "class": "vegetables",
+      "bbox": [
+        53,
+        320,
+        266,
+        640
+      ]
+    }
+  ],
+  "img395.jpg": [
+    {
+      "class": "pizza_slice",
+      "bbox": [
+        53,
+        0,
+        266,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        320,
+        53,
+        640,
+        266
+      ]
+    },
+    {
+      "class": "drink",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img396.jpg": [
+    {
+      "class": "salad",
+      "bbox": [
+        53,
+        0,
+        267,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        360,
+        320,
+        600
+      ]
+    }
+  ],
+  "img397.jpg": [
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        53,
+        320,
+        266
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        32,
+        320,
+        288,
+        640
+      ]
+    }
+  ],
+  "img398.jpg": [
+    {
+      "class": "rice",
+      "bbox": [
+        0,
+        0,
+        319,
+        320
+      ]
+    },
+    {
+      "class": "roti",
+      "bbox": [
+        341,
+        0,
+        619,
+        320
+      ]
+    },
+    {
+      "class": "egg",
+      "bbox": [
+        0,
+        320,
+        320,
+        640
+      ]
+    }
+  ],
+  "img399.jpg": [
+    {
+      "class": "pulao",
+      "bbox": [
+        0,
+        70,
+        320,
+        250
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        0,
+        326,
+        320,
+        633
+      ]
+    }
+  ],
+  "img400.jpg": [
+    {
+      "class": "roti",
+      "bbox": [
+        0,
+        0,
+        319,
+        319
+      ]
+    },
+    {
+      "class": "fruits",
+      "bbox": [
+        373,
+        0,
+        586,
+        320
+      ]
+    },
+    {
+      "class": "bread_slice",
+      "bbox": [
+        0,
+        373,
+        320,
+        586
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodVision - Multi-Food Recognition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="app-container">
+        <header class="app-header">
+            <h1>🍽️ FoodVision</h1>
+            <p class="subtitle">Multi-Food Recognition & Calorie Insights</p>
+        </header>
+
+        <main class="main-content">
+            <!-- LEFT PANEL: Image Upload & Display -->
+            <section class="left-panel">
+                <div class="card image-card">
+                    
+                    <!-- Upload Zone -->
+                    <div id="upload-zone" class="upload-zone">
+                        <div class="upload-content">
+                            <span class="upload-icon">📁</span>
+                            <h3>Drag & Drop Image</h3>
+                            <p>or click to browse</p>
+                            <input type="file" id="file-input" accept="image/jpeg, image/png, image/webp" hidden>
+                        </div>
+                    </div>
+
+                    <!-- Image Display (Hidden initially) -->
+                    <div id="display-container" class="display-container hidden">
+                        <div class="image-wrapper">
+                            <div class="image-canvas-container">
+                                <img id="uploaded-image" src="" alt="Uploaded food">
+                                <canvas id="canvas-overlay"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <div class="controls">
+                        <button id="btn-upload" class="btn btn-primary">📁 Choose File</button>
+                        <button id="btn-sample1" class="btn btn-secondary">🖼️ Sample 1</button>
+                        <button id="btn-sample2" class="btn btn-secondary">🖼️ Sample 2</button>
+                        <button id="btn-sample3" class="btn btn-secondary">🖼️ Sample 3</button>
+                        <button id="btn-clear" class="btn btn-danger hidden">🗑️ Clear</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RIGHT PANEL: Results -->
+            <section class="right-panel">
+                <div class="card results-card">
+                    <h2>📊 Detection Results</h2>
+                    
+                    <!-- Loading State -->
+                    <div id="loading-state" class="loading-state hidden">
+                        <div class="spinner"></div>
+                        <p>Analyzing image with YOLOv8...</p>
+                    </div>
+
+                    <!-- Error State -->
+                    <div id="error-state" class="error-state hidden">
+                        <p id="error-message"></p>
+                    </div>
+
+                    <!-- Empty State -->
+                    <div id="empty-state" class="empty-state">
+                        <p>Upload an image to see results</p>
+                    </div>
+
+                    <!-- Results Content -->
+                    <div id="results-content" class="results-content hidden">
+                        <!-- Total Summary Card -->
+                        <div class="summary-card">
+                            <div class="summary-header">
+                                <h3>🔥 Total Calories</h3>
+                                <span id="total-calories" class="total-cal-value">0 kcal</span>
+                            </div>
+                            <p id="total-items">0 items detected</p>
+                        </div>
+
+                        <!-- Individual Detections List -->
+                        <div id="detections-list" class="detections-list">
+                            <!-- Detection cards injected here via JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>CS619 Final Project • Powered by <strong>YOLOv8</strong></p>
+            <p class="small-text">Recognizes: Roti, Egg, Drink, Fruits, Vegetables, Salad, Pizza, Pulao, Bread, Rice</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
