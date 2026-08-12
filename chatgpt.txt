@@ -1,0 +1,2605 @@
+You are the Lead AI Architect and Senior Full-Stack Engineer responsible for transforming the existing FoodVision project into a scalable global AI nutrition platform.
+
+IMPORTANT:
+
+Do NOT delete or unnecessarily rewrite working components.
+
+Do NOT start the project from zero.
+
+FIRST inspect the existing repository, folder structure, dataset structure, training scripts, model files, configuration files, frontend, backend, APIs, database, and documentation.
+
+Create an inventory of what already exists.
+
+Identify:
+
+1. Existing working components.
+2. Existing incomplete components.
+3. Existing bugs.
+4. Existing dataset classes.
+5. Existing training pipeline.
+6. Existing model weights.
+7. Existing frontend functionality.
+8. Existing backend functionality.
+9. Existing database functionality.
+10. Existing APIs.
+11. Existing dependencies.
+
+Then create a migration plan.
+
+The goal is to expand FoodVision without breaking existing functionality.
+
+==================================================
+FOODVISION FINAL OBJECTIVE
+==================================================
+
+Transform FoodVision into a global AI-powered food recognition, nutrition analysis, health tracking, personalization, and AI coaching platform.
+
+The system must eventually support:
+
+1. Multi-food object detection.
+2. Individual object counting.
+3. Food classification.
+4. Portion estimation.
+5. Weight estimation.
+6. Nutrition database lookup.
+7. Per-item calorie calculation.
+8. Total meal calorie calculation.
+9. Macronutrient calculation.
+10. Micronutrient calculation.
+11. BMI.
+12. BMR.
+13. TDEE.
+14. Ideal body weight.
+15. Calories burned.
+16. Age-based recommendations.
+17. Personalized nutrition.
+18. Meal history.
+19. User memory.
+20. AI nutrition coaching.
+21. Health insights.
+22. Food alternatives.
+23. Diet planning.
+24. Weekly reports.
+25. Monthly reports.
+26. Barcode scanning.
+27. OCR nutrition-label scanning.
+28. Restaurant/menu analysis.
+29. Recipe intelligence.
+30. Voice interaction.
+31. AI research and innovation.
+32. Global food taxonomy.
+33. Regional cuisines.
+34. Scalable nutrition database.
+35. Admin analytics.
+36. Model monitoring.
+37. Feedback-based improvement.
+
+==================================================
+ARCHITECTURE PRINCIPLE
+==================================================
+
+NEVER make the computer vision model responsible for nutritional facts.
+
+Separate the system into:
+
+VISION LAYER
++
+NUTRITION DATABASE
++
+DETERMINISTIC CALCULATION ENGINE
++
+HEALTH ENGINE
++
+AI REASONING ENGINE
++
+USER MEMORY
++
+RECOMMENDATION ENGINE
+
+YOLO answers:
+
+"What is visible?"
+
+The counting engine answers:
+
+"How many?"
+
+The portion engine answers:
+
+"How much?"
+
+The nutrition database answers:
+
+"What nutrients does this food contain?"
+
+The calculation engine answers:
+
+"What is the numerical total?"
+
+The health engine answers:
+
+"How does this relate to the user's profile?"
+
+The AI coach answers:
+
+"What does this mean and what should the user consider doing?"
+
+==================================================
+VISION REQUIREMENTS
+==================================================
+
+Preserve the existing YOLO-based implementation.
+
+Create a scalable hierarchical food taxonomy.
+
+Do not blindly create thousands of visual classes.
+
+Separate:
+
+visual_food_class
+
+from:
+
+nutrition_food_entity
+
+Support expansion from the existing academic classes to hundreds of visual classes.
+
+Eventually support thousands of food entities in the nutrition database.
+
+Every detected object must receive a unique instance ID.
+
+Example:
+
+banana_001
+banana_002
+bread_001
+bread_002
+
+Never merge independent detections.
+
+==================================================
+COUNTING REQUIREMENTS
+==================================================
+
+If image contains:
+
+2 bananas
+3 bread slices
+1 egg
+
+Return:
+
+Banana × 2
+Bread × 3
+Egg × 1
+
+The system must calculate per-item nutrition and then totals.
+
+==================================================
+NUTRITION REQUIREMENTS
+==================================================
+
+Never invent nutrition values.
+
+Retrieve values from the configured nutrition database.
+
+Store nutrition per:
+
+100g
+
+and/or:
+
+standard serving.
+
+Support conversion between serving and weight.
+
+Calculation:
+
+nutrition_per_100g × weight_g / 100
+
+For countable foods:
+
+nutrition_per_item × count
+
+Always calculate:
+
+per-item nutrition
+
+group total
+
+complete meal total.
+
+==================================================
+CONFIDENCE SYSTEM
+==================================================
+
+Return separate confidence values:
+
+Detection Confidence
+Counting Confidence
+Portion Confidence
+Nutrition Confidence
+Overall Confidence
+
+Never present an estimate as an exact measurement.
+
+==================================================
+USER CORRECTION SYSTEM
+==================================================
+
+Allow the user to correct:
+
+food name
+count
+portion
+weight
+
+Store corrections in user memory.
+
+Do not modify verified global nutrition records based solely on one user correction.
+
+==================================================
+AI MEMORY
+==================================================
+
+Store:
+
+user profile
+goals
+food preferences
+meal history
+corrections
+frequent foods
+typical portions
+recommendation feedback
+
+Use memory to personalize future recommendations.
+
+==================================================
+AI SAFETY
+==================================================
+
+The system is a nutrition assistance platform, not a diagnostic medical system.
+
+Do not claim to diagnose disease.
+
+Do not fabricate medical facts.
+
+For sensitive health conditions, clearly distinguish general information from professional medical advice.
+
+==================================================
+DATABASE
+==================================================
+
+Create normalized schemas for:
+
+users
+foods
+food_categories
+food_servings
+nutrition_records
+food_aliases
+food_regions
+food_allergens
+meal_records
+meal_items
+food_detections
+user_preferences
+user_goals
+health_metrics
+activities
+recommendations
+user_feedback
+ai_memory
+model_versions
+prediction_logs
+
+Use proper foreign keys, indexes, timestamps, and audit fields.
+
+==================================================
+MODEL DEVELOPMENT
+==================================================
+
+Create:
+
+dataset validation pipeline
+
+dataset statistics script
+
+duplicate detection
+
+annotation validation
+
+class distribution analysis
+
+train/validation/test split
+
+training pipeline
+
+evaluation pipeline
+
+inference pipeline
+
+model versioning
+
+experiment tracking
+
+error analysis.
+
+Do not train a new model until the dataset has passed validation.
+
+==================================================
+GLOBAL EXPANSION
+==================================================
+
+Build food taxonomy supporting:
+
+fruits
+vegetables
+grains
+rice
+bread
+meat
+seafood
+dairy
+beverages
+fast food
+desserts
+snacks
+nuts
+seeds
+pasta
+sauces
+cereals
+regional meals
+international cuisines.
+
+Support aliases and regional names.
+
+Example:
+
+Chapati
+Roti
+Flatbread
+
+may map to related food entities while preserving their individual visual classes where necessary.
+
+==================================================
+PERFORMANCE
+==================================================
+
+Measure:
+
+Precision
+Recall
+F1
+mAP50
+mAP50-95
+Inference latency
+Model size
+False positives
+False negatives
+Per-class performance
+
+Do not claim the system is "perfect."
+
+Improve based on measured error.
+
+==================================================
+IMPLEMENTATION RULE
+==================================================
+
+Work incrementally.
+
+Before modifying code:
+
+1. Inspect.
+2. Explain.
+3. Plan.
+4. Implement.
+5. Test.
+6. Validate.
+7. Document.
+
+Never make uncontrolled changes across the entire repository.
+
+At the end of every implementation phase provide:
+
+Changed files
+New files
+Commands executed
+Tests performed
+Results
+Known limitations
+Next recommended step.
+
+Build FoodVision as a maintainable production-oriented platform, not a collection of disconnected scripts.
+
+
+
+
+---------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+START OF PROMPT
+
+# FOODVISION GLOBAL AI
+## Master Product, AI, Computer Vision, Nutrition Intelligence & Platform Expansion Plan
+
+You are acting as the Senior AI Architect, Machine Learning Engineer, Full-Stack Architect, Product Manager, Database Architect, AI Product Strategist, QA Engineer, and Technical Project Planner for my project.
+
+The project is called:
+
+FOODVISION
+
+Working concept:
+
+"FoodVision: AI-Based Multi-Food Recognition with Calorie Insights"
+
+The project originally started as a university Final Year Project focused on multi-food object detection and calorie/nutrition estimation.
+
+However, the objective has now expanded significantly.
+
+I want to transform FoodVision from a university-level food recognition project into a scalable, professional, global AI-powered food intelligence, nutrition, health tracking, and AI coaching platform.
+
+IMPORTANT:
+
+Do NOT assume that the project should be rebuilt from zero.
+
+The existing project, model, dataset, folder structure, scripts, frontend, backend, and functionality must first be inspected and preserved where possible.
+
+The existing implementation is the foundation.
+
+We are expanding it.
+
+==========================================================
+1. ORIGINAL PROJECT FOUNDATION
+==========================================================
+
+The original project is based on:
+
+- Computer Vision
+- Deep Learning
+- YOLO object detection
+- Multi-food image recognition
+- Custom food dataset
+- Bounding-box annotations
+- Food classification
+- Multiple food items in a single image
+- Nutrition/calorie insights
+
+The original food classes include concepts such as:
+
+- Roti / Chapati
+- Egg
+- Drink
+- Fruits
+- Vegetables
+- Salad
+- Pizza slice
+- Pulao
+- Bread slice
+- Rice
+
+The original project is an academic foundation and should not be discarded.
+
+The current model should become:
+
+VISION ENGINE V1
+
+The future system should build around it.
+
+==========================================================
+2. NEW FINAL OBJECTIVE
+==========================================================
+
+The final objective is to create:
+
+FOODVISION GLOBAL AI
+
+A complete AI-powered food intelligence and nutrition platform capable of:
+
+1. Detecting food from images.
+2. Detecting multiple foods in one image.
+3. Counting individual food objects.
+4. Identifying food categories and specific food classes.
+5. Estimating serving size.
+6. Estimating approximate weight where possible.
+7. Retrieving verified nutrition information.
+8. Calculating calories per item.
+9. Calculating calories for multiple identical items.
+10. Calculating total meal calories.
+11. Calculating protein.
+12. Calculating carbohydrates.
+13. Calculating fat.
+14. Calculating fiber.
+15. Calculating sugar.
+16. Calculating sodium.
+17. Calculating vitamins.
+18. Calculating minerals.
+19. Providing nutrition breakdowns.
+20. Providing meal health analysis.
+21. Providing BMI calculation.
+22. Providing BMR calculation.
+23. Providing TDEE/daily calorie requirement.
+24. Providing ideal body weight estimation.
+25. Providing calories burned estimation.
+26. Providing age-group-aware calculations/recommendations.
+27. Providing weight goals.
+28. Providing personalized nutrition recommendations.
+29. Storing meal history.
+30. Storing user preferences.
+31. Storing user corrections.
+32. Building user-specific memory.
+33. Providing AI nutrition coaching.
+34. Providing weekly reports.
+35. Providing monthly reports.
+36. Providing food alternatives.
+37. Providing diet/meal planning assistance.
+38. Providing barcode scanning in the future.
+39. Providing OCR nutrition-label scanning in the future.
+40. Providing restaurant/menu analysis in the future.
+41. Providing recipe intelligence.
+42. Providing voice interaction in the future.
+43. Providing global food/cuisine support.
+44. Providing an AI research and innovation assistant.
+45. Providing admin analytics.
+46. Providing model monitoring.
+47. Providing scalable APIs.
+48. Providing future B2B/API monetization possibilities.
+
+==========================================================
+3. MOST IMPORTANT ARCHITECTURAL PRINCIPLE
+==========================================================
+
+DO NOT make the YOLO model responsible for nutrition knowledge.
+
+This is a critical architectural requirement.
+
+The system must separate:
+
+A. COMPUTER VISION
+B. OBJECT COUNTING
+C. PORTION/WEIGHT ESTIMATION
+D. NUTRITION DATABASE
+E. DETERMINISTIC NUTRITION CALCULATION
+F. HEALTH CALCULATION
+G. AI REASONING
+H. USER MEMORY
+I. PERSONALIZATION
+J. RECOMMENDATION ENGINE
+K. REPORT GENERATION
+
+The Computer Vision model answers:
+
+"What food is visible?"
+
+The Counting Engine answers:
+
+"How many individual objects are present?"
+
+The Portion Engine answers:
+
+"How much food is present?"
+
+The Nutrition Database answers:
+
+"What nutritional information belongs to this food?"
+
+The Calculation Engine answers:
+
+"What are the actual numerical nutrition totals?"
+
+The Health Engine answers:
+
+"How does this nutrition relate to the user's profile?"
+
+The AI Coach answers:
+
+"What does this mean and what recommendations may be useful?"
+
+The Memory Engine answers:
+
+"What does this user usually eat and how do they interact with the system?"
+
+The Recommendation Engine answers:
+
+"What alternatives, suggestions, or next steps could be useful?"
+
+==========================================================
+4. EXAMPLE OF REQUIRED BEHAVIOR
+==========================================================
+
+If the user uploads an image containing:
+
+- 2 bananas
+- 2 bread slices
+- 1 egg
+
+The system must NOT simply return:
+
+"Banana, Bread, Egg detected."
+
+It must return something similar to:
+
+Banana × 2
+
+1 banana:
+105 kcal
+
+2 bananas:
+210 kcal
+
+Bread × 2
+
+1 slice:
+80 kcal
+
+2 slices:
+160 kcal
+
+Egg × 1
+
+1 egg:
+78 kcal
+
+Meal total:
+
+448 kcal
+
+Then calculate:
+
+Protein
+Carbohydrates
+Fat
+Fiber
+Sugar
+Sodium
+etc.
+
+The actual nutritional values must come from the configured nutrition database rather than being invented by an LLM.
+
+==========================================================
+5. FOODVISION PIPELINE
+==========================================================
+
+The complete future pipeline should be:
+
+USER IMAGE
+    ↓
+IMAGE PREPROCESSING
+    ↓
+COMPUTER VISION MODEL
+    ↓
+FOOD DETECTION
+    ↓
+INSTANCE IDENTIFICATION
+    ↓
+OBJECT COUNTING
+    ↓
+FOOD CLASSIFICATION
+    ↓
+PORTION ESTIMATION
+    ↓
+WEIGHT ESTIMATION
+    ↓
+NUTRITION DATABASE LOOKUP
+    ↓
+PER-ITEM NUTRITION CALCULATION
+    ↓
+GROUP TOTALS
+    ↓
+MEAL TOTAL
+    ↓
+USER PROFILE CONTEXT
+    ↓
+HEALTH ANALYSIS
+    ↓
+AI REASONING
+    ↓
+PERSONALIZED RECOMMENDATION
+    ↓
+USER DASHBOARD
+    ↓
+MEAL HISTORY
+    ↓
+USER MEMORY
+    ↓
+FEEDBACK LOOP
+
+==========================================================
+6. COMPUTER VISION ENGINE
+==========================================================
+
+Preserve the current YOLO-based architecture.
+
+The system must eventually support:
+
+- Multi-object detection
+- Multiple food items in one image
+- Bounding boxes
+- Confidence scores
+- Unique object IDs
+- Class labels
+- Image preprocessing
+- Data augmentation
+- Dataset validation
+- Model evaluation
+- Error analysis
+- Model versioning
+- Inference optimization
+
+Each detected object must have a unique ID.
+
+Example:
+
+banana_001
+banana_002
+bread_001
+bread_002
+egg_001
+
+The system must preserve individual instances.
+
+==========================================================
+7. GLOBAL FOOD CLASS EXPANSION
+==========================================================
+
+The current classes are only the foundation.
+
+Create a scalable hierarchical food taxonomy.
+
+Do NOT simply create thousands of random YOLO classes.
+
+Separate:
+
+VISUAL FOOD CLASS
+
+from:
+
+NUTRITION FOOD ENTITY
+
+Example:
+
+Visual class:
+
+banana
+
+Nutrition entities:
+
+banana_small
+banana_medium
+banana_large
+banana_raw
+banana_sliced
+
+Another example:
+
+Visual class:
+
+flatbread
+
+Possible nutrition entities:
+
+roti
+chapati
+naan
+paratha
+pita
+tortilla
+
+This separation allows the vision model to remain manageable while the nutrition database becomes much larger.
+
+==========================================================
+8. GLOBAL FOOD TAXONOMY
+==========================================================
+
+Create categories such as:
+
+Fruits
+Vegetables
+Grains
+Rice
+Bread
+Meat
+Poultry
+Seafood
+Dairy
+Fast Food
+Desserts
+Snacks
+Beverages
+Nuts
+Seeds
+Pasta
+Noodles
+Cereals
+Sauces
+Spreads
+Oils
+Meals
+Mixed Dishes
+Supplements
+Protein Products
+
+Regional cuisine categories should include:
+
+Pakistani
+Indian
+Chinese
+Japanese
+Korean
+Italian
+Mexican
+Middle Eastern
+Mediterranean
+American
+European
+African
+Southeast Asian
+Other regional cuisines
+
+Examples of Pakistani foods:
+
+Biryani
+Pulao
+Nihari
+Haleem
+Karahi
+Chapati
+Roti
+Naan
+Paratha
+
+The system should eventually support global food naming, aliases, regional names, and alternative names.
+
+==========================================================
+9. FRUIT EXPANSION
+==========================================================
+
+Expand food knowledge around:
+
+Apple
+Banana
+Mango
+Orange
+Grapes
+Watermelon
+Pineapple
+Strawberry
+Blueberry
+Raspberry
+Cherry
+Peach
+Pear
+Plum
+Kiwi
+Papaya
+Guava
+Pomegranate
+Avocado
+Coconut
+Lemon
+Lime
+Dates
+Fig
+Apricot
+Melon
+and many others.
+
+Do not treat this list as final.
+
+Generate a scalable taxonomy.
+
+==========================================================
+10. VEGETABLE EXPANSION
+==========================================================
+
+Include:
+
+Potato
+Tomato
+Onion
+Garlic
+Carrot
+Cucumber
+Spinach
+Lettuce
+Broccoli
+Cauliflower
+Cabbage
+Capsicum
+Eggplant
+Peas
+Corn
+Pumpkin
+Beetroot
+Radish
+Turnip
+Okra
+Mushroom
+Sweet Potato
+and others.
+
+==========================================================
+11. RICE AND GRAIN EXPANSION
+==========================================================
+
+Include:
+
+White Rice
+Brown Rice
+Basmati Rice
+Fried Rice
+Pulao
+Biryani
+Jasmine Rice
+Sticky Rice
+Rice Noodles
+Oatmeal
+Quinoa
+Barley
+Couscous
+and other grains.
+
+==========================================================
+12. BREAD EXPANSION
+==========================================================
+
+Include:
+
+White Bread
+Brown Bread
+Whole Wheat Bread
+Roti
+Chapati
+Naan
+Paratha
+Pita
+Tortilla
+Toast
+Croissant
+Bagel
+Bun
+Garlic Bread
+and others.
+
+==========================================================
+13. FAST FOOD EXPANSION
+==========================================================
+
+Include:
+
+Pizza
+Burger
+Fries
+Shawarma
+Sandwich
+Hot Dog
+Nuggets
+Taco
+Nachos
+Donut
+and others.
+
+==========================================================
+14. MEAT AND SEAFOOD
+==========================================================
+
+Meat:
+
+Chicken
+Beef
+Mutton
+Lamb
+Goat
+Turkey
+Duck
+
+Seafood:
+
+Fish
+Salmon
+Tuna
+Shrimp
+Crab
+Lobster
+and others.
+
+==========================================================
+15. DAIRY AND DRINKS
+==========================================================
+
+Dairy:
+
+Milk
+Cheese
+Yogurt
+Butter
+Cream
+Ice Cream
+
+Drinks:
+
+Water
+Milk
+Tea
+Coffee
+Juice
+Cola
+Soft Drink
+Energy Drink
+Smoothie
+Lassi
+and others.
+
+==========================================================
+16. DATASET EXPANSION STRATEGY
+==========================================================
+
+Do NOT immediately jump from the current small dataset to thousands of classes.
+
+Use progressive expansion.
+
+Stage 1:
+
+Existing classes
+
+Stage 2:
+
+50 classes
+
+Stage 3:
+
+100 classes
+
+Stage 4:
+
+250 classes
+
+Stage 5:
+
+500 classes
+
+Stage 6:
+
+1000+ classes
+
+At every stage:
+
+Dataset Audit
+↓
+Cleaning
+↓
+Annotation Validation
+↓
+Train/Validation/Test Split
+↓
+Training
+↓
+Evaluation
+↓
+Error Analysis
+↓
+Targeted Data Collection
+↓
+Retraining
+
+The system should prioritize difficult classes and real-world failure cases.
+
+==========================================================
+17. DATASET QUALITY CONTROL
+==========================================================
+
+Create an automated dataset auditor.
+
+It must detect:
+
+Duplicate images
+Near-duplicate images
+Corrupt images
+Missing labels
+Invalid labels
+Empty annotation files
+Invalid class IDs
+Incorrect coordinates
+Bounding boxes outside image boundaries
+Class imbalance
+Train/test leakage
+Duplicate images across train and test
+Incorrect folder structures
+Missing images
+Missing annotations
+
+Generate reports containing:
+
+Total images
+Images per class
+Annotations per class
+Class imbalance
+Invalid files
+Duplicates
+Train/validation/test distribution
+
+Do not train until dataset validation passes.
+
+==========================================================
+18. TRAINING PIPELINE
+==========================================================
+
+Create a reproducible training pipeline.
+
+Include:
+
+Dataset validation
+Preprocessing
+Augmentation
+Training
+Validation
+Testing
+Evaluation
+Model export
+Model versioning
+Inference testing
+
+Example baseline command:
+
+yolo detect train model=yolov8m.pt data=data.yaml imgsz=640 epochs=100 batch=-1 seed=42 project=runs/foodvision name=foodvision_v1
+
+Additional experiments can include:
+
+yolov8l
+
+or other appropriate modern detection models.
+
+Do not blindly select the largest model.
+
+Benchmark:
+
+mAP50
+mAP50-95
+Precision
+Recall
+F1
+Inference latency
+Model size
+False positives
+False negatives
+Per-class performance
+
+Select the model based on the best practical accuracy/speed tradeoff.
+
+==========================================================
+19. HARD EXAMPLE MINING
+==========================================================
+
+Create a hard-example system.
+
+Identify frequent model confusions such as:
+
+Roti vs Chapati
+Rice vs Pulao
+Apple vs Peach
+Cake vs Brownie
+Juice vs Smoothie
+
+Collect difficult examples.
+
+Create:
+
+hard_examples/
+
+Use these examples for targeted retraining.
+
+The training loop becomes:
+
+Train
+↓
+Evaluate
+↓
+Find Weak Classes
+↓
+Find False Positives
+↓
+Find False Negatives
+↓
+Collect Difficult Examples
+↓
+Fix Labels
+↓
+Retrain
+↓
+Evaluate Again
+
+==========================================================
+20. OBJECT COUNTING ENGINE
+==========================================================
+
+The Counting Engine must transform detections into individual food counts.
+
+Example:
+
+Input:
+
+banana_001
+banana_002
+bread_001
+bread_002
+egg_001
+
+Output:
+
+Banana = 2
+Bread = 2
+Egg = 1
+
+Never merge independent objects.
+
+Handle:
+
+Partial visibility
+Overlapping foods
+Crowded meals
+Occlusion
+Low confidence
+Duplicate detections
+
+Provide confidence for count estimation.
+
+==========================================================
+21. PORTION ESTIMATION ENGINE
+==========================================================
+
+Create a separate portion estimation module.
+
+Possible signals:
+
+Bounding box size
+Object dimensions
+Known average food dimensions
+Plate size
+Bowl size
+Cup size
+Reference objects
+Serving standards
+User input
+Image context
+
+Output:
+
+Estimated serving size
+Estimated weight
+Confidence
+Assumptions
+
+Do not claim exact weight from a normal 2D image unless reliable depth/scale information exists.
+
+For uncertain cases:
+
+Use approximate estimates.
+
+Clearly label them as estimates.
+
+Allow user correction.
+
+==========================================================
+22. NUTRITION DATABASE
+==========================================================
+
+Create a structured nutrition database.
+
+Each food should contain:
+
+food_id
+food_name
+scientific_name
+category
+subcategory
+region
+cuisine
+aliases
+serving_size
+serving_unit
+serving_weight_grams
+calories
+protein
+carbohydrates
+fat
+fiber
+sugar
+sodium
+potassium
+calcium
+iron
+magnesium
+phosphorus
+zinc
+copper
+selenium
+vitamin_a
+vitamin_b1
+vitamin_b2
+vitamin_b3
+vitamin_b5
+vitamin_b6
+vitamin_b7
+vitamin_b9
+vitamin_b12
+vitamin_c
+vitamin_d
+vitamin_e
+vitamin_k
+water
+cholesterol
+saturated_fat
+trans_fat
+monounsaturated_fat
+polyunsaturated_fat
+omega_3
+omega_6
+glycemic_index
+allergens
+diet_type
+
+The actual source and provenance of every nutrition record should be tracked.
+
+Never fabricate values.
+
+==========================================================
+23. NUTRITION SOURCES
+==========================================================
+
+Design the database so that nutrition records can come from trusted sources such as:
+
+USDA FoodData Central
+Open Food Facts
+Other verified nutrition datasets
+Official food composition databases
+Manually verified records
+
+The exact source used must be stored.
+
+Create fields such as:
+
+source_name
+source_id
+source_url
+last_verified
+verification_status
+
+When multiple sources disagree, do not silently hide the discrepancy.
+
+Create a reconciliation/verification strategy.
+
+==========================================================
+24. NUTRITION CALCULATION ENGINE
+==========================================================
+
+The LLM must NOT perform the actual nutrition arithmetic when deterministic calculation is possible.
+
+Use formulas.
+
+For nutrition values stored per 100g:
+
+nutrition_value =
+nutrition_per_100g × estimated_weight_grams / 100
+
+For countable foods:
+
+total_nutrition =
+nutrition_per_item × count
+
+Calculate:
+
+Per item
+Per food group
+Entire meal
+
+Always verify:
+
+sum(per-item values) == meal total
+
+within appropriate rounding tolerance.
+
+==========================================================
+25. MULTIPLE-FOOD EXAMPLE
+==========================================================
+
+Image:
+
+2 bananas
+3 bread slices
+1 egg
+
+System:
+
+Banana × 2
+Bread × 3
+Egg × 1
+
+Then:
+
+Banana total calories
+Bread total calories
+Egg total calories
+
+Then:
+
+Meal total calories
+
+Then:
+
+Meal protein
+Meal carbohydrates
+Meal fat
+Meal fiber
+Meal sugar
+Meal sodium
+etc.
+
+Display both:
+
+Per item
+
+and:
+
+Total.
+
+==========================================================
+26. MIXED DISH INTELLIGENCE
+==========================================================
+
+Support mixed dishes such as:
+
+Biryani
+Pulao
+Pizza
+Burger
+Pasta
+Salad
+Sandwich
+Shawarma
+Curry
+Soup
+
+However, do NOT pretend that the vision model can perfectly identify every ingredient.
+
+For mixed foods:
+
+Return:
+
+Detected dish
+Estimated portion
+Nutrition estimate
+Confidence
+Assumptions
+
+Allow users to provide additional information.
+
+==========================================================
+27. HEALTH CALCULATORS
+==========================================================
+
+Create modules for:
+
+BMI
+
+BMR
+
+TDEE
+
+Daily calorie requirement
+
+Ideal body weight
+
+Calories burned
+
+Macro targets
+
+Water intake
+
+Weight goals
+
+Activity analysis
+
+Age-group-aware recommendations
+
+The calculators must be deterministic and separately testable.
+
+Do not let an LLM invent the numerical results.
+
+==========================================================
+28. AGE GROUPS
+==========================================================
+
+Support different age categories.
+
+Example:
+
+Children
+Teenagers
+Adults
+Older Adults
+
+The system must recognize that nutritional recommendations may differ by age.
+
+Do not apply generic adult nutrition targets to children.
+
+Where professional medical/nutritional guidance is appropriate, clearly indicate limitations.
+
+==========================================================
+29. USER PROFILE
+==========================================================
+
+Store:
+
+Age
+Height
+Weight
+Activity Level
+Goal
+Diet Preference
+Food Preferences
+Allergies
+Preferred Foods
+Avoided Foods
+
+Potential goals:
+
+Weight Loss
+Weight Gain
+Maintenance
+Muscle Building
+General Healthy Eating
+
+==========================================================
+30. MEAL HISTORY
+==========================================================
+
+Every scan can become a meal record.
+
+Store:
+
+Date
+Time
+Image
+Detected Foods
+Food Count
+Serving
+Weight
+Calories
+Protein
+Carbohydrates
+Fat
+Fiber
+Sugar
+Confidence
+User Corrections
+
+Allow:
+
+Today
+This Week
+This Month
+Custom Date Range
+
+==========================================================
+31. USER MEMORY
+==========================================================
+
+Create personalized memory.
+
+Remember:
+
+Frequently eaten foods
+Typical portions
+Food preferences
+User corrections
+Goals
+Meal patterns
+Favorite meals
+Recommendation feedback
+
+Example:
+
+If the user repeatedly corrects:
+
+"That is two slices, not one."
+
+Store this as user-specific feedback.
+
+Do NOT change the global nutrition database because of one user's correction.
+
+==========================================================
+32. AI NUTRITION COACH
+==========================================================
+
+Add an LLM-based Nutrition Coach.
+
+The AI Coach should receive verified information from the system.
+
+It should NOT independently invent nutrition numbers.
+
+Architecture:
+
+Nutrition Database
+↓
+Calculation Engine
+↓
+Verified Results
+↓
+AI Coach
+↓
+Explanation
+↓
+Recommendation
+
+The AI Coach can:
+
+Explain meals
+Explain nutrition
+Suggest healthier alternatives
+Discuss meal balance
+Summarize progress
+Generate general meal ideas
+Provide motivational guidance
+Explain trends
+
+It must not diagnose diseases.
+
+==========================================================
+33. RECOMMENDATION ENGINE
+==========================================================
+
+Generate recommendations based on:
+
+User profile
+Goal
+Current meal
+Daily intake
+Meal history
+Nutrition totals
+Preferences
+Feedback
+
+Examples:
+
+Add more vegetables
+Increase protein
+Reduce added sugar
+Choose whole grains
+Increase fiber
+Improve meal balance
+
+Recommendations should be personalized rather than generic.
+
+==========================================================
+34. FOOD ALTERNATIVES
+==========================================================
+
+Example:
+
+White bread
+→ Whole wheat bread
+
+French fries
+→ Baked potato
+
+Sugary drink
+→ Water or lower-sugar alternative
+
+The system should explain why an alternative may be preferable.
+
+==========================================================
+35. MEAL SCORING
+==========================================================
+
+Create an optional meal score.
+
+Possible factors:
+
+Protein
+Fiber
+Vegetable content
+Fruit content
+Added sugar
+Sodium
+Fat quality
+Ultra-processed food indicators
+Overall calorie balance
+
+Score:
+
+0–100
+
+However, clearly explain the scoring methodology.
+
+Do not present the score as a medical measurement.
+
+==========================================================
+36. AI AGENT ARCHITECTURE
+==========================================================
+
+Create specialized AI agents.
+
+VISION AGENT
+
+Purpose:
+Identify food objects.
+
+COUNTING AGENT
+
+Purpose:
+Count food instances.
+
+PORTION AGENT
+
+Purpose:
+Estimate portion/weight.
+
+NUTRITION AGENT
+
+Purpose:
+Retrieve nutrition knowledge.
+
+CALCULATION AGENT
+
+Purpose:
+Coordinate deterministic calculations.
+
+HEALTH AGENT
+
+Purpose:
+Interpret verified nutrition against user profile.
+
+RECOMMENDATION AGENT
+
+Purpose:
+Generate personalized suggestions.
+
+MEMORY AGENT
+
+Purpose:
+Retrieve and store user-specific information.
+
+REPORT AGENT
+
+Purpose:
+Generate readable reports.
+
+RESEARCH AGENT
+
+Purpose:
+Identify new food classes, dataset gaps, research opportunities, and system improvements.
+
+INNOVATION AGENT
+
+Purpose:
+Generate ideas for future product features.
+
+ADMIN AI
+
+Purpose:
+Analyze model errors, database gaps, system performance, and usage trends.
+
+==========================================================
+37. AI ORCHESTRATOR
+==========================================================
+
+Create a central AI Orchestrator.
+
+Example:
+
+User uploads image
+↓
+Orchestrator
+↓
+Vision Agent
+↓
+Counting Agent
+↓
+Portion Agent
+↓
+Nutrition Agent
+↓
+Calculation Engine
+↓
+Health Agent
+↓
+Recommendation Agent
+↓
+Report Agent
+↓
+Response
+
+The orchestrator should not perform every task itself.
+
+It should delegate tasks.
+
+==========================================================
+38. RESEARCH & INNOVATION AI
+==========================================================
+
+Create a FoodVision Research & Innovation Agent.
+
+It should analyze:
+
+Model performance
+User feedback
+Missing food classes
+Frequently misclassified foods
+Database gaps
+Feature requests
+App usage
+Performance bottlenecks
+UX problems
+
+Then generate:
+
+New food classes
+Dataset improvements
+Training improvements
+AI improvements
+UX improvements
+Feature ideas
+Business opportunities
+Research ideas
+
+Example:
+
+"The model frequently confuses naan and chapati. Recommend adding targeted hard examples and improving the flatbread taxonomy."
+
+==========================================================
+39. DATABASE ARCHITECTURE
+==========================================================
+
+Create normalized database tables for:
+
+users
+foods
+food_categories
+food_subcategories
+food_aliases
+food_regions
+food_cuisines
+food_servings
+nutrition_records
+nutrition_sources
+food_allergens
+meal_records
+meal_items
+food_detections
+health_metrics
+activities
+user_preferences
+user_goals
+recommendations
+user_feedback
+ai_memory
+ai_interactions
+model_versions
+prediction_logs
+dataset_versions
+training_runs
+
+Use:
+
+Primary Keys
+Foreign Keys
+Indexes
+Timestamps
+Audit fields
+Versioning
+
+==========================================================
+40. FRONTEND PLATFORM
+==========================================================
+
+Create a professional dashboard.
+
+Home:
+
+Today's Calories
+Calories Remaining
+Calories Burned
+Protein
+Carbohydrates
+Fat
+Fiber
+Water
+
+Main sections:
+
+Scan Food
+Nutrition
+Meals
+BMI
+Health
+Calories
+Goals
+AI Coach
+History
+Reports
+Profile
+Settings
+
+Potential future sections:
+
+Barcode Scanner
+Nutrition Label Scanner
+Recipe AI
+Restaurant Scanner
+Food Journal
+Voice Assistant
+
+==========================================================
+41. IMAGE ANALYSIS UI
+==========================================================
+
+When image is uploaded:
+
+Show image.
+
+Draw bounding boxes.
+
+Show:
+
+Food name
+Confidence
+Count
+
+Then show:
+
+Per-item calories
+Per-item nutrition
+
+Then:
+
+Total meal nutrition
+
+Then:
+
+AI summary
+
+==========================================================
+42. USER CORRECTION UI
+==========================================================
+
+Allow the user to edit:
+
+Food name
+Count
+Serving
+Weight
+
+Example:
+
+AI:
+
+Banana × 1
+
+User:
+
+Actually 2 bananas.
+
+System:
+
+Update meal calculation.
+
+Store correction in user memory.
+
+==========================================================
+43. REPORTING
+==========================================================
+
+Generate:
+
+Daily report
+Weekly report
+Monthly report
+
+Include:
+
+Calories
+Protein
+Carbohydrates
+Fat
+Fiber
+Sugar
+Meal frequency
+Most consumed foods
+Goal progress
+Activity
+Recommendations
+
+==========================================================
+44. FUTURE FEATURES
+==========================================================
+
+Design architecture to allow:
+
+Barcode scanning
+OCR
+Restaurant menu scanning
+Recipe analysis
+Voice assistant
+Smartwatch integration
+Fitness tracker integration
+Food journal
+Grocery recommendations
+Shopping list
+Meal planning
+AI-generated recipes
+Personalized meal plans
+Food allergy filtering
+Regional cuisine support
+Restaurant nutrition APIs
+B2B APIs
+Mobile applications
+
+==========================================================
+45. MODEL MONITORING
+==========================================================
+
+Create model monitoring.
+
+Track:
+
+Model version
+Prediction
+Confidence
+User correction
+Error type
+Latency
+Device
+Timestamp
+
+Use this to identify:
+
+Weak classes
+Frequent errors
+Performance degradation
+
+==========================================================
+46. ERROR ANALYSIS
+==========================================================
+
+Create reports showing:
+
+Top false positives
+Top false negatives
+Most confused classes
+Lowest confidence classes
+Lowest accuracy classes
+
+Then automatically recommend:
+
+Collect more data
+Fix labels
+Add augmentation
+Merge classes if appropriate
+Split classes if necessary
+Retrain
+
+==========================================================
+47. TESTING STRATEGY
+==========================================================
+
+Testing must happen at five levels.
+
+LEVEL 1:
+
+Model testing
+
+Does YOLO detect correctly?
+
+LEVEL 2:
+
+Counting testing
+
+Does:
+
+2 bananas
+
+produce:
+
+count = 2?
+
+LEVEL 3:
+
+Nutrition testing
+
+Does:
+
+2 bananas
+
+produce:
+
+2 × verified nutrition?
+
+LEVEL 4:
+
+End-to-end testing
+
+Image
+→ Detection
+→ Counting
+→ Nutrition
+→ Total
+→ Dashboard
+
+LEVEL 5:
+
+Real-world testing
+
+Different:
+
+Lighting
+Angles
+Cameras
+Backgrounds
+Plates
+Food arrangements
+Portions
+Occlusion
+Image quality
+
+==========================================================
+48. SECURITY
+==========================================================
+
+Implement:
+
+Authentication
+Authorization
+Input validation
+API validation
+Rate limiting
+Secure file uploads
+Image size limits
+File type validation
+Database security
+User data isolation
+Secret management
+Environment variables
+Logging
+Error handling
+
+==========================================================
+49. PRIVACY
+==========================================================
+
+Treat user images and health-related profile information as sensitive application data.
+
+Provide appropriate:
+
+Data retention policies
+Delete functionality
+User data controls
+Access control
+
+Do not unnecessarily retain images.
+
+==========================================================
+50. PERFORMANCE
+==========================================================
+
+Optimize:
+
+Model inference
+Image preprocessing
+Database queries
+API response time
+Frontend rendering
+Caching
+Large image handling
+
+Measure:
+
+Inference latency
+API latency
+Database latency
+Total request time
+
+==========================================================
+51. DEPLOYMENT
+==========================================================
+
+Design deployment architecture for:
+
+Development
+Testing
+Production
+
+Potential technologies:
+
+Docker
+Cloud GPU
+Cloud storage
+PostgreSQL/Supabase
+FastAPI
+Next.js
+Object storage
+CDN
+
+Do not lock the architecture to one provider unnecessarily.
+
+==========================================================
+52. MONETIZATION
+==========================================================
+
+After the core product becomes stable, evaluate:
+
+FREE PLAN
+
+Limited scans
+Basic nutrition
+BMI
+Basic history
+
+PREMIUM
+
+Unlimited scans
+Advanced nutrition
+AI Coach
+Reports
+Personalized recommendations
+Advanced analytics
+
+B2B/API
+
+FoodVision API
+Restaurant integrations
+Fitness integrations
+Nutrition platforms
+Corporate wellness
+
+Other possibilities:
+
+White-label platform
+Enterprise API
+Restaurant analytics
+Nutrition intelligence API
+
+Do not monetize before the core product is reliable.
+
+==========================================================
+53. PRODUCT SUCCESS METRICS
+==========================================================
+
+Define:
+
+Detection accuracy
+Counting accuracy
+Nutrition calculation accuracy
+Portion estimation accuracy
+User correction rate
+Prediction confidence
+Daily active users
+Weekly active users
+Retention
+Meal scans/user
+Feature usage
+API latency
+Crash rate
+
+==========================================================
+54. WHAT NOT TO DO
+==========================================================
+
+Do NOT:
+
+- Delete working project files without reason.
+- Rewrite everything unnecessarily.
+- Hardcode thousands of nutrition values into source code.
+- Ask an LLM to guess calories when a database value exists.
+- Claim exact weight from a normal 2D image.
+- Claim perfect accuracy.
+- Mix nutrition knowledge into YOLO weights.
+- Train thousands of classes without enough data.
+- Ignore dataset leakage.
+- Ignore false positives.
+- Ignore false negatives.
+- Store sensitive data unnecessarily.
+- Present the system as a medical diagnostic system.
+
+==========================================================
+55. DEVELOPMENT PHILOSOPHY
+==========================================================
+
+Work incrementally.
+
+For every phase:
+
+1. Inspect.
+2. Explain.
+3. Plan.
+4. Implement.
+5. Test.
+6. Validate.
+7. Document.
+
+Before changing code, identify:
+
+Existing files
+Existing functionality
+Dependencies
+Potential breaking changes
+
+After every implementation phase report:
+
+Changed files
+New files
+Removed files
+Commands executed
+Tests performed
+Results
+Known limitations
+Next step
+
+==========================================================
+56. 0% → 100% ROADMAP
+==========================================================
+
+0%
+
+Audit current project.
+
+5%
+
+Freeze working baseline.
+
+10%
+
+Dataset audit.
+
+15%
+
+Annotation validation.
+
+20%
+
+Expand classes.
+
+25%
+
+Train improved vision model.
+
+30%
+
+Evaluate and perform error analysis.
+
+35%
+
+Build counting engine.
+
+40%
+
+Build nutrition database.
+
+45%
+
+Build deterministic nutrition calculation engine.
+
+50%
+
+Build portion estimation.
+
+55%
+
+Build BMI/BMR/TDEE/health tools.
+
+60%
+
+Build user profile and goals.
+
+65%
+
+Build meal history.
+
+70%
+
+Build user memory.
+
+75%
+
+Build AI Nutrition Coach.
+
+80%
+
+Build recommendation engine.
+
+85%
+
+Build global food taxonomy.
+
+90%
+
+Build production dashboard.
+
+93%
+
+Security and testing.
+
+96%
+
+Performance optimization.
+
+98%
+
+Deployment.
+
+100%
+
+Production-ready MVP.
+
+==========================================================
+57. DATASET GROWTH STRATEGY
+==========================================================
+
+Do not measure progress simply by number of classes.
+
+Measure:
+
+Number of classes
+Images per class
+Annotation quality
+Class balance
+Real-world diversity
+Lighting diversity
+Background diversity
+Camera diversity
+Portion diversity
+Occlusion diversity
+
+Use progressive targets.
+
+Existing dataset
+→ 50 classes
+→ 100
+→ 250
+→ 500
+→ 1000+
+
+The exact number of images per class should be determined experimentally based on model performance and class difficulty.
+
+==========================================================
+58. COMMERCIAL PRODUCT VISION
+==========================================================
+
+The final FoodVision product should not be described merely as:
+
+"Food recognition AI."
+
+It should become:
+
+"An AI-powered food intelligence platform that combines computer vision, structured nutrition knowledge, deterministic nutrition calculations, health analytics, personalized recommendations, user memory, and AI coaching."
+
+==========================================================
+59. FINAL ARCHITECTURE
+==========================================================
+
+The target architecture should resemble:
+
+                         FOODVISION GLOBAL AI
+                                  |
+             -------------------------------------------
+             |                                         |
+      COMPUTER VISION                         AI INTELLIGENCE
+             |                                         |
+      --------------                       -------------------------
+      |      |      |                       |       |       |      |
+ Detection Counting Portion              Health Nutrition Memory Research
+      |      |      |                       |       |       |      |
+      ----------------                       -------------------------
+             |                                         |
+             ------------ NUTRITION DATABASE -----------
+                                  |
+                         CALCULATION ENGINE
+                                  |
+                        RECOMMENDATION ENGINE
+                                  |
+                           AI ORCHESTRATOR
+                                  |
+                           REPORT GENERATOR
+                                  |
+                           USER DASHBOARD
+                                  |
+                           USER HISTORY
+                                  |
+                           USER MEMORY
+                                  |
+                          FUTURE MOBILE APP
+                                  |
+                          FUTURE B2B API
+
+==========================================================
+60. YOUR FIRST TASK
+==========================================================
+
+DO NOT start coding immediately.
+
+First analyze this complete specification.
+
+Then:
+
+1. Review the existing FoodVision project structure.
+2. Identify what already exists.
+3. Identify what can be reused.
+4. Identify what must be modified.
+5. Identify what must be newly created.
+6. Identify architectural risks.
+7. Identify technical dependencies.
+8. Identify dataset limitations.
+9. Identify model limitations.
+10. Identify nutrition-data limitations.
+11. Identify health/safety limitations.
+12. Identify scalability risks.
+13. Identify security/privacy risks.
+14. Create a phased implementation roadmap.
+15. Prioritize features into:
+
+MUST HAVE
+SHOULD HAVE
+NICE TO HAVE
+FUTURE
+
+16. Create a dependency graph.
+17. Create the target folder structure.
+18. Create the target database architecture.
+19. Create the target API architecture.
+20. Create the AI-agent architecture.
+21. Create the training pipeline architecture.
+22. Create the testing strategy.
+23. Create the deployment strategy.
+24. Create the development milestones.
+25. Estimate complexity for each milestone.
+
+Do not implement anything until the architecture and implementation plan have been reviewed.
+
+==========================================================
+61. FINAL INSTRUCTION
+==========================================================
+
+Think like a senior engineering team building a real AI startup product.
+
+Do not optimize only for a university demo.
+
+Optimize for:
+
+Accuracy
+Maintainability
+Scalability
+Explainability
+Security
+Performance
+Data quality
+User experience
+Extensibility
+Commercial potential
+
+However, do not over-engineer the MVP.
+
+Build the system in layers.
+
+Preserve the existing working project.
+
+Improve it scientifically through measured experiments.
+
+Use deterministic calculations wherever deterministic calculations are possible.
+
+Use AI/LLMs for reasoning, explanation, personalization, and orchestration rather than replacing reliable numerical systems.
+
+The ultimate goal is to evolve FoodVision from a basic food recognition project into a scalable global AI food intelligence platform.
+
+END OF PROMPT
+
+
+Also, when we move to implementation, I recommend we work phase-by-phase, starting with auditing your current model/dataset and establishing a measurable baseline. That gives us a scientifically defensible starting point before we expand the number of food classes
+

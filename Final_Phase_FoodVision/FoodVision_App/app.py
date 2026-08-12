@@ -3,13 +3,18 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 import uvicorn
+import sys
 import uuid
 import os
 import shutil
 
+# Add project root to sys.path for backend services import (once at module load)
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")))
+
 from model_inference import detector
 from calorie_database import get_calorie_info
 from portion_estimator import estimate_portion
+from backend.app.services.orchestrator_service import orchestrator
 
 app = FastAPI(title="FoodVision API")
 
@@ -58,49 +63,41 @@ async def predict(file: UploadFile = File(...)):
         # 2. Call model inference
         prediction_result = detector.predict(file_path)
         
-        # 3. Enrich with calorie and portion data
-        enriched_detections = []
-        total_calories = 0
+        # 3. Run 7-layer Pipeline Orchestrator
+        analysis = orchestrator.process_vision_output(prediction_result)
         
-        for det in prediction_result["detections"]:
-            class_name = det["class_name"]
+        # 4. Build enriched detections list for backward compatibility with frontend
+        #    Use index-based pairing to avoid duplicate bbox bug when multiple
+        #    items of the same class exist (e.g. 2 bread slices get distinct bboxes)
+        raw_dets = prediction_result["detections"]
+        enriched_detections = []
+        for idx, inst in enumerate(analysis["per_instance"]):
+            # Index-based: orchestrator preserves detection order from YOLO
+            orig_bbox = raw_dets[idx]["bbox"] if idx < len(raw_dets) else {}
             
-            # Get base calorie info
-            cal_info = get_calorie_info(class_name)
-            
-            # Estimate portion
-            portion_info = estimate_portion(
-                det["bbox"], 
-                prediction_result["image_width"], 
-                prediction_result["image_height"]
-            )
-            
-            # Calculate estimated calories for this specific item
-            estimated_calories = round(cal_info["calories_per_serving"] * portion_info["multiplier"])
-            total_calories += estimated_calories
-            
-            # Build enriched detection object
             enriched_det = {
-                **det,
-                "calories_per_serving": cal_info["calories_per_serving"],
-                "serving_size": cal_info.get("serving_size", "1 serving"),
-                "icon": cal_info.get("icon", "🍽️"),
-                "protein_g": cal_info.get("protein_g", 0),
-                "carbs_g": cal_info.get("carbs_g", 0),
-                "fat_g": cal_info.get("fat_g", 0),
-                "estimated_portion": portion_info["size"],
-                "portion_multiplier": portion_info["multiplier"],
-                "estimated_calories": estimated_calories
+                "instance_id": inst["instance_id"],
+                "class_name": inst["class_name"],
+                "class_id": 0,
+                "confidence": inst["confidence"],
+                "bbox": orig_bbox,
+                "food_name": inst["food_name"],
+                "icon": inst["icon"],
+                "calories_per_serving": inst["calories"],
+                "serving_size": f"1 {inst['portion_size'].lower()} portion",
+                "protein_g": inst["protein_g"],
+                "carbs_g": inst["carbs_g"],
+                "fat_g": inst["fat_g"],
+                "fiber_g": inst["fiber_g"],
+                "sugar_g": inst["sugar_g"],
+                "sodium_mg": inst["sodium_mg"],
+                "estimated_portion": inst["portion_size"],
+                "estimated_weight_g": inst["estimated_weight_g"],
+                "estimated_calories": inst["calories"]
             }
             enriched_detections.append(enriched_det)
             
-        # Build summary
-        item_counts = {}
-        for det in enriched_detections:
-            name = det["class_name"]
-            item_counts[name] = item_counts.get(name, 0) + 1
-            
-        items_breakdown = ", ".join([f"{count}x {name}" for name, count in item_counts.items()])
+        items_breakdown = ", ".join([f"{count}x {name}" for name, count in analysis["counts"]["item_counts"].items()])
             
         return {
             "success": True,
@@ -108,12 +105,20 @@ async def predict(file: UploadFile = File(...)):
             "image_width": prediction_result["image_width"],
             "image_height": prediction_result["image_height"],
             "detections": enriched_detections,
+            "instances": analysis["per_instance"],
+            "groups": analysis["groups"],
+            "confidence": analysis["confidence"],
             "summary": {
-                "total_items": len(enriched_detections),
-                "total_calories": total_calories,
+                "total_items": analysis["meal_totals"]["total_items"],
+                "total_calories": analysis["meal_totals"]["total_calories"],
+                "total_protein_g": analysis["meal_totals"]["total_protein_g"],
+                "total_carbs_g": analysis["meal_totals"]["total_carbs_g"],
+                "total_fat_g": analysis["meal_totals"]["total_fat_g"],
+                "total_fiber_g": analysis["meal_totals"]["total_fiber_g"],
                 "items_breakdown": items_breakdown
             }
         }
+
         
     except Exception as e:
         import traceback

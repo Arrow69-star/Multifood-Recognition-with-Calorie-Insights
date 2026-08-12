@@ -1,0 +1,69 @@
+# FoodVision Global Hierarchical Food Taxonomy & Mapping Configuration
+
+version: "1.0"
+
+categories:
+  fruits:
+    display_name: "Fruits"
+    visual_classes:
+      - fruit_apple
+      - fruit_banana
+      - fruit_mango
+      - fruit_orange
+      - fruit_strawberry
+    nutrition_entities:
+      apple_raw: { calories_100g: 52, protein_100g: 0.3, carbs_100g: 13.8, fat_100g: 0.2, fiber_100g: 2.4 }
+      banana_raw: { calories_100g: 89, protein_100g: 1.1, carbs_100g: 22.8, fat_100g: 0.3, fiber_100g: 2.6 }
+      mango_raw: { calories_100g: 60, protein_100g: 0.8, carbs_100g: 15.0, fat_100g: 0.4, fiber_100g: 1.6 }
+
+  bread_and_flatbreads:
+    display_name: "Breads & Flatbreads"
+    visual_classes:
+      - bread_slice
+      - roti
+      - flatbread
+      - naan
+    nutrition_entities:
+      roti_chapati: { calories_100g: 300, protein_100g: 8.8, carbs_100g: 45.0, fat_100g: 9.3, fiber_100g: 6.2, aliases: ["roti", "chapati", "phulka"] }
+      naan_plain: { calories_100g: 310, protein_100g: 9.0, carbs_100g: 50.0, fat_100g: 7.5, fiber_100g: 2.2, aliases: ["naan", "tandoori_naan"] }
+      white_bread_slice: { calories_100g: 265, protein_100g: 9.0, carbs_100g: 49.0, fat_100g: 3.2, fiber_100g: 2.7, aliases: ["bread", "bread_slice", "toast"] }
+
+  rice_and_grains:
+    display_name: "Rice & Grains"
+    visual_classes:
+      - rice
+      - pulao
+      - biryani
+    nutrition_entities:
+      white_rice_cooked: { calories_100g: 130, protein_100g: 2.7, carbs_100g: 28.0, fat_100g: 0.3, fiber_100g: 0.4, aliases: ["rice", "plain_rice", "basmati_rice"] }
+      pulao_rice: { calories_100g: 125, protein_100g: 3.0, carbs_100g: 20.0, fat_100g: 4.0, fiber_100g: 0.9, aliases: ["pulao", "vegetable_pulao"] }
+      chicken_biryani: { calories_100g: 165, protein_100g: 8.5, carbs_100g: 19.5, fat_100g: 6.2, fiber_100g: 1.1, aliases: ["biryani", "chicken_biryani"] }
+
+  eggs_and_dairy:
+    display_name: "Eggs & Dairy"
+    visual_classes:
+      - egg
+    nutrition_entities:
+      egg_boiled: { calories_100g: 155, protein_100g: 12.6, carbs_100g: 1.1, fat_100g: 10.6, fiber_100g: 0.0, aliases: ["egg", "boiled_egg", "fried_egg"] }
+
+  fast_food:
+    display_name: "Fast Food"
+    visual_classes:
+      - pizza_slice
+      - burger
+      - fries
+    nutrition_entities:
+      pizza_cheese: { calories_100g: 266, protein_100g: 11.0, carbs_100g: 33.0, fat_100g: 10.0, fiber_100g: 2.3, aliases: ["pizza", "pizza_slice"] }
+
+# Mapping Visual YOLO Classes to Default Nutrition Entities
+visual_class_mappings:
+  roti: "roti_chapati"
+  egg: "egg_boiled"
+  drink: "beverage_generic"
+  fruits: "banana_raw"
+  vegetables: "vegetables_mixed_cooked"
+  salad: "salad_mixed_raw"
+  pizza_slice: "pizza_cheese"
+  pulao: "pulao_rice"
+  bread_slice: "white_bread_slice"
+  rice: "white_rice_cooked"

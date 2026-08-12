@@ -215,14 +215,39 @@ function drawBoundingBoxes(detections, origWidth, origHeight) {
 // SECTION 7: Results Rendering
 // ═══════════════════════════════════════════════════════════
 function renderResults(data) {
-    if (data.detections.length === 0) {
+    if (!data.detections || data.detections.length === 0) {
         showError("No food items detected in this image.");
         return;
     }
 
     // Update Summary
     totalCaloriesEl.textContent = `${data.summary.total_calories} kcal`;
-    totalItemsEl.textContent = `${data.summary.total_items} items detected`;
+    totalItemsEl.textContent = `${data.summary.total_items} items detected (${data.summary.items_breakdown})`;
+
+    // Update Macro Totals
+    const pEl = document.getElementById("total-protein");
+    const cEl = document.getElementById("total-carbs");
+    const fEl = document.getElementById("total-fat");
+    const fibEl = document.getElementById("total-fiber");
+    if (pEl) pEl.textContent = `P: ${data.summary.total_protein_g || 0}g`;
+    if (cEl) cEl.textContent = `C: ${data.summary.total_carbs_g || 0}g`;
+    if (fEl) fEl.textContent = `F: ${data.summary.total_fat_g || 0}g`;
+    if (fibEl) fibEl.textContent = `Fiber: ${data.summary.total_fiber_g || 0}g`;
+
+    // Update Multi-Level Confidence Ratings
+    if (data.confidence) {
+        const confDet = document.getElementById("conf-det");
+        const confCount = document.getElementById("conf-count");
+        const confPortion = document.getElementById("conf-portion");
+        const confNut = document.getElementById("conf-nut");
+        const confOverall = document.getElementById("conf-overall");
+        
+        if (confDet) confDet.textContent = `${(data.confidence.detection * 100).toFixed(0)}%`;
+        if (confCount) confCount.textContent = `${(data.confidence.counting * 100).toFixed(0)}%`;
+        if (confPortion) confPortion.textContent = `${(data.confidence.portion * 100).toFixed(0)}%`;
+        if (confNut) confNut.textContent = `${(data.confidence.nutrition * 100).toFixed(0)}%`;
+        if (confOverall) confOverall.textContent = `${(data.confidence.overall * 100).toFixed(0)}%`;
+    }
 
     // Clear list
     detectionsList.innerHTML = "";
@@ -236,11 +261,14 @@ function renderResults(data) {
         card.style.borderLeftColor = color;
         card.style.animationDelay = `${index * 0.1}s`; // Staggered animation
         
+        const instanceIdText = det.instance_id ? `<small style="opacity:0.6;">[${det.instance_id}]</small>` : '';
+        
         card.innerHTML = `
             <div class="det-header">
                 <div class="det-title">
-                    <span>${det.icon}</span>
-                    <span style="text-transform: capitalize;">${det.class_name.replace(/_/g, ' ')}</span>
+                    <span>${det.icon || '🍽️'}</span>
+                    <span style="text-transform: capitalize;">${(det.food_name || det.class_name).replace(/_/g, ' ')}</span>
+                    ${instanceIdText}
                 </div>
                 <div class="det-conf">${(det.confidence * 100).toFixed(1)}%</div>
             </div>
@@ -248,7 +276,7 @@ function renderResults(data) {
                 <div class="det-cal">${det.estimated_calories} kcal</div>
                 <div>Portion: <strong>${det.estimated_portion}</strong></div>
                 <div style="grid-column: span 2; opacity: 0.8; font-size: 0.8rem;">
-                    Serving: ${det.serving_size} (${det.calories_per_serving} kcal/srv)
+                    Estimated Weight: ~${det.estimated_weight_g || 100}g
                 </div>
                 <div style="grid-column: span 2;">
                     <div class="macros-row">
@@ -268,6 +296,45 @@ function renderResults(data) {
     errorState.classList.add("hidden");
     resultsContent.classList.remove("hidden");
 }
+
+// Add event listener for Health calculator button
+document.addEventListener("DOMContentLoaded", () => {
+    const btnCalc = document.getElementById("btn-calc-health");
+    if (btnCalc) {
+        btnCalc.addEventListener("click", async () => {
+            const w = parseFloat(document.getElementById("user-weight")?.value || 70);
+            const h = parseFloat(document.getElementById("user-height")?.value || 170);
+            const a = parseInt(document.getElementById("user-age")?.value || 25);
+            
+            try {
+                const res = await fetch("/api/v1/health/calculate", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        weight_kg: w,
+                        height_cm: h,
+                        age_years: a,
+                        gender: "male",
+                        activity_level: "moderate",
+                        goal: "weight_loss"
+                    })
+                });
+                const data = await res.json();
+                if (data.success && data.health) {
+                    const resBox = document.getElementById("health-results");
+                    document.getElementById("val-bmi").textContent = data.health.bmi.bmi;
+                    document.getElementById("val-category").textContent = data.health.bmi.category;
+                    document.getElementById("val-bmr").textContent = data.health.bmr_kcal;
+                    document.getElementById("val-tdee").textContent = data.health.tdee_kcal;
+                    if (resBox) resBox.classList.remove("hidden");
+                }
+            } catch (err) {
+                console.error("Health calculation error:", err);
+            }
+        });
+    }
+});
+
 
 // ═══════════════════════════════════════════════════════════
 // SECTION 8: UI Utilities

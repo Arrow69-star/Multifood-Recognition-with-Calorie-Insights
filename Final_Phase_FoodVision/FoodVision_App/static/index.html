@@ -78,11 +78,46 @@
                         <!-- Total Summary Card -->
                         <div class="summary-card">
                             <div class="summary-header">
-                                <h3>🔥 Total Calories</h3>
+                                <h3>🔥 Meal Calorie & Macro Total</h3>
                                 <span id="total-calories" class="total-cal-value">0 kcal</span>
                             </div>
                             <p id="total-items">0 items detected</p>
+                            <div id="macro-totals" class="macro-totals-grid">
+                                <span id="total-protein" class="macro-badge protein-badge">P: 0g</span>
+                                <span id="total-carbs" class="macro-badge carbs-badge">C: 0g</span>
+                                <span id="total-fat" class="macro-badge fat-badge">F: 0g</span>
+                                <span id="total-fiber" class="macro-badge fiber-badge">Fiber: 0g</span>
+                            </div>
                         </div>
+
+                        <!-- Multi-Level Confidence Bar -->
+                        <div id="confidence-card" class="confidence-card">
+                            <h4>🎯 Multi-Level Confidence Rating</h4>
+                            <div class="confidence-grid">
+                                <div class="conf-item"><span>Detection:</span><strong id="conf-det">0%</strong></div>
+                                <div class="conf-item"><span>Counting:</span><strong id="conf-count">0%</strong></div>
+                                <div class="conf-item"><span>Portion:</span><strong id="conf-portion">0%</strong></div>
+                                <div class="conf-item"><span>Nutrition:</span><strong id="conf-nut">0%</strong></div>
+                                <div class="conf-item overall-conf"><span>Overall Trust:</span><strong id="conf-overall">0%</strong></div>
+                            </div>
+                        </div>
+
+                        <!-- Health & BMI Sync Widget -->
+                        <div class="health-card">
+                            <h4>🩺 Personal Health Sync</h4>
+                            <div class="health-inputs">
+                                <input type="number" id="user-weight" placeholder="Weight (kg)" value="70">
+                                <input type="number" id="user-height" placeholder="Height (cm)" value="170">
+                                <input type="number" id="user-age" placeholder="Age" value="25">
+                                <button id="btn-calc-health" class="btn btn-sm btn-secondary">Calculate BMI/TDEE</button>
+                            </div>
+                            <div id="health-results" class="health-results-grid hidden">
+                                <div>BMI: <strong id="val-bmi">--</strong> (<span id="val-category">--</span>)</div>
+                                <div>BMR: <strong id="val-bmr">--</strong> kcal</div>
+                                <div>TDEE: <strong id="val-tdee">--</strong> kcal</div>
+                            </div>
+                        </div>
+
 
                         <!-- Individual Detections List -->
                         <div id="detections-list" class="detections-list">

@@ -417,3 +417,74 @@ body {
 .app-header h1 {
     background-clip: text;
 }
+
+/* Macro Totals & Confidence Cards */
+.macro-totals-grid {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 0.6rem;
+}
+
+.macro-badge {
+    font-size: 0.8rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 8px;
+    font-weight: 600;
+}
+.protein-badge { background: rgba(255, 107, 107, 0.2); color: #ff6b6b; border: 1px solid rgba(255, 107, 107, 0.4); }
+.carbs-badge { background: rgba(254, 202, 87, 0.2); color: #feca57; border: 1px solid rgba(254, 202, 87, 0.4); }
+.fat-badge { background: rgba(29, 209, 161, 0.2); color: #1dd1a1; border: 1px solid rgba(29, 209, 161, 0.4); }
+.fiber-badge { background: rgba(168, 85, 247, 0.2); color: #a855f7; border: 1px solid rgba(168, 85, 247, 0.4); }
+
+.confidence-card, .health-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    margin-top: 0.8rem;
+}
+
+.confidence-card h4, .health-card h4 {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    color: #a0aec0;
+}
+
+.confidence-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.4rem;
+    font-size: 0.8rem;
+}
+
+.overall-conf {
+    grid-column: span 2;
+    color: #6c5ce7;
+    font-size: 0.85rem;
+}
+
+.health-inputs {
+    display: flex;
+    gap: 0.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.health-inputs input {
+    width: 25%;
+    padding: 0.3rem 0.5rem;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+    font-size: 0.8rem;
+}
+
+.health-results-grid {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.85rem;
+    color: #10b981;
+    margin-top: 0.4rem;
+}
+
