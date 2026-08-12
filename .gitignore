@@ -30,6 +30,10 @@ uploads/
 # Final Report & Presentation (too large / not code)
 Final_Phase_FoodVision/Final Project Report.doc
 Final_Phase_FoodVision/Final_Presentation_FYP.ppt
+Chatgpt.txt
+claude.txt
+gemini.txt
+food-calorie-app-master-plan.md
 
 # YOLO training run caches (can be regenerated)
 *.cache

@@ -1,0 +1,11 @@
+{
+  "version_name": "test_v1.1",
+  "base_model": "yolov8n.pt",
+  "epochs": 1,
+  "batch_size": 8,
+  "image_size": 640,
+  "learning_rate": 0.005,
+  "dataset_directory": "D:\\Multifood Recognition with Calorie Insights\\Phase_2_Model_Training\\06_Split_Dataset",
+  "created_at": "2026-08-12T11:45:38.833905",
+  "status": "configured"
+}

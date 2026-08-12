@@ -1,5 +1,6 @@
-# Correct root path for Phase 2
-path: D:/Multifood Project/Phase_2_Model_Training/06_Split_Dataset
+# Relative root path for dataset
+path: ./
+
 
 train: Train_Set/images
 val: Test_Set/images

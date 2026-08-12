@@ -1,0 +1,103 @@
+# PROJECT MASTERPLAN: GLOBAL AI-POWERED NUTRITION, BMI & MULTI-FOOD ECOSYSTEM
+
+## 1. PROJECT VISION & OBJECTIVE
+To transform a local 10-class food detection prototype into a commercial, multi-platform health ecosystem. The platform will perform multi-item food detection, instance counting (e.g., detecting 2 bananas and multiplying portion metrics), 4-stage cooking/ripeness gradient analysis, portion volume estimation, and comprehensive health tracking (BMI, BMR, TDEE, macro/micro targets).
+
+---
+
+## 2. SYSTEM ARCHITECTURE & AI PIPELINE
+
+[User Photo Input]
+       │
+       ▼
+[STAGE 1: Object Detection & Instance Segmentation]
+  - Framework: YOLOv8 / YOLOv11 Instance Segmentation
+  - Functions: Boundary detection, class identification, individual item counting.
+       │
+       ▼
+[STAGE 2: Fine-Grained Cooking Gradient & Attribute Classifier]
+  - Framework: Secondary CNN / ResNet Classifier or Mask Pixel-Texture Analysis
+  - Functions: Detects preparation state (Raw, Boiled, Fried, Grilled) and ripeness.
+       │
+       ▼
+[STAGE 3: Portion & Volume Estimation Engine]
+  - Framework: Pixel Area / Depth Heuristics
+  - Math: Item Count × Standard Portion Weight (g) = Total Weight (g)
+       │
+       ▼
+[STAGE 4: Health Engine & Nutrition Aggregator]
+  - Math Engine: Aggregates calories, protein, carbs, fats, and micronutrients.
+  - Profile Sync: Matches intake against user BMI, BMR, TDEE, and daily caloric deficit/surplus goals.
+
+---
+
+## 3. CORE MATHEMATICAL FORMULAS
+
+1. Body Mass Index (BMI):
+   BMI = Weight_kg / (Height_m)^2
+
+2. Basal Metabolic Rate (BMR - Mifflin-St Jeor):
+   - For Males: BMR = (10 × Weight_kg) + (6.25 × Height_cm) - (5 × Age_years) + 5
+   - For Females: BMR = (10 × Weight_kg) + (6.25 × Height_cm) - (5 × Age_years) - 161
+
+3. Total Daily Energy Expenditure (TDEE):
+   TDEE = BMR × Activity_Multiplier (Range: 1.2 for Sedentary to 1.9 for Extremely Active)
+
+4. Multi-Item Calorie Aggregation:
+   Total_Calories = Sum_i=1_to_N [ Count_i × Portion_Weight_i × (Calories_i / 100g) ]
+
+---
+
+## 4. END-TO-END EXECUTION ROADMAP (STEPS 0 TO 100)
+
+### PHASE A: DATASET & AI BRAIN EXPANSION (STEPS 1 - 25)
+- Steps 1-5: Merge local dataset with public food datasets (Food-101, Open Images Food) to expand from 10 to 100+ global food classes.
+- Steps 6-10: Convert annotations from Bounding Boxes to Polygon Instance Segmentation (YOLOv8-Seg) to capture exact surface area.
+- Steps 11-15: Build a synthetic data generation script to auto-compose multi-item plates (e.g., combining 2 bananas, 1 roti, and rice on a single background).
+- Steps 16-20: Establish data augmentation pipelines (color jittering, lighting changes, rotation, cooking texture variations).
+- Steps 21-25: Train and export fine-tuned models to ONNX, CoreML, and TFLite formats for mobile and server edge execution.
+
+### PHASE B: HEALTH, BMI & NUTRITION ENGINE (STEPS 26 - 50)
+- Steps 26-30: Program the core health algorithms (BMI, BMR, TDEE, Target Caloric Deficit/Surplus).
+- Steps 31-35: Design and build a relational Nutrition Database (PostgreSQL/SQLite) linking Class IDs to macros and micros per 100g.
+- Steps 36-40: Develop the Multi-Item Counting Aggregator logic in Python to handle item additions, subtractions, and multiplier math.
+- Steps 41-45: Build the 4-Cooking-Gradient modifier engine (adjusting caloric density based on state: Raw vs. Fried vs. Boiled vs. Grilled).
+- Steps 46-50: Build macro-balancing recommendation logic tailored to user goals (Keto, Muscle Gain, Weight Loss, Diabetic Care).
+
+### PHASE C: BACKEND API & MOBILE PLATFORM DEVELOPMENT (STEPS 51 - 75)
+- Steps 51-55: Build a high-throughput FastAPI (Python) backend serving REST API endpoints for model inference and user state.
+- Steps 56-60: Implement JWT authentication, encrypted user profile storage, and Redis caching for quick database lookups.
+- Steps 61-65: Construct the Mobile Application in Flutter/Dart (iOS & Android) with a custom camera view and real-time bounding box/mask overlays.
+- Steps 66-70: Develop user dashboards featuring Calorie Rings, Macro Progress Bars, BMI trends, and Daily Meal Diaries.
+- Steps 71-75: Implement offline-first capability using local TFLite inference for users without active internet connections.
+
+### PHASE D: DEPLOYMENT, MONETIZATION & GLOBAL LAUNCH (STEPS 76 - 100)
+- Steps 76-80: Deploy backend services on AWS / DigitalOcean with GPU-backed auto-scaling worker nodes.
+- Steps 81-85: Integrate payment processors (Stripe, Apple In-App Purchases, Google Play Billing) for subscription models.
+- Steps 86-90: Conduct closed beta testing with 100 active users; collect edge-case food photos and fine-tune model parameters.
+- Steps 91-95: Implement App Store Optimization (ASO), privacy compliance (GDPR/HIPAA for personal health data), and localization/multi-language support.
+- Steps 96-100: Public launch, marketing campaigns, corporate wellness B2B partnerships, and setting up CI/CD pipelines for continuous model retrain loops.
+
+---
+
+## 5. TECH STACK SELECTION
+
+- Mobile App: Flutter (Dart)
+- Backend API: FastAPI (Python)
+- Database: PostgreSQL + Supabase
+- Cache: Redis
+- AI Core: Ultralytics YOLOv8/v11 (Segmentation & Detection) + PyTorch
+- Cloud & Infrastructure: AWS EC2 / RunPod / Docker
+- Edge Export: ONNX / TensorRT / CoreML / TFLite
+
+---
+
+## 6. MONETIZATION MODEL
+
+1. Freemium B2C Subscription:
+   - Free Tier: Manual meal logging, basic BMI/BMR metrics, 5 AI scans per day.
+   - Pro Tier ($9.99/mo): Unlimited AI multi-food scans, preparation gradient recognition, micro-nutrient tracking, custom AI meal plans.
+2. B2B Gym & Trainer Platform:
+   - Dashboard subscriptions for personal trainers and nutritionists to monitor client logs remotely.
+3. Corporate Health Programs:
+   - Enterprise licensing for corporate wellness initiatives.
